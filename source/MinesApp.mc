@@ -12,6 +12,7 @@ class MinesApp extends Application.AppBase
     public var n_mines;
 
     public var view;
+    public var delegate;
 
     function initialize() 
     {
@@ -70,7 +71,8 @@ class MinesApp extends Application.AppBase
     public function getInitialView() as [Views] or [Views, InputDelegates] 
     {
         view = new MinesView();
-        return [ view , new MinesDelegate() ];
+        delegate = new MinesDelegate();
+        return [view, delegate];
     }
 
 }

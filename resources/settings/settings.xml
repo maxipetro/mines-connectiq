@@ -1,0 +1,93 @@
+<settings>
+    <setting propertyKey="@Properties.NumberMines" title="Number of Mines">
+        <settingConfig type="list">      
+            <listEntry value="0">0</listEntry>      
+            <listEntry value="1">1</listEntry>
+            <listEntry value="2">2</listEntry>
+            <listEntry value="3">3</listEntry>
+            <listEntry value="4">4</listEntry>
+            <listEntry value="5">5</listEntry>
+            <listEntry value="6">6</listEntry>
+            <listEntry value="7">7</listEntry>
+            <listEntry value="8">8</listEntry>
+            <listEntry value="9">9</listEntry>
+            <listEntry value="10">10</listEntry>
+            <listEntry value="11">11</listEntry>
+            <listEntry value="12">12</listEntry>
+            <listEntry value="13">13</listEntry>
+            <listEntry value="14">14</listEntry>
+            <listEntry value="15">15</listEntry>
+            <listEntry value="16">16</listEntry>
+            <listEntry value="17">17</listEntry>
+            <listEntry value="18">18</listEntry>
+            <listEntry value="19">19</listEntry>
+            <listEntry value="20">20</listEntry>
+            <listEntry value="21">21</listEntry>
+            <listEntry value="22">22</listEntry>
+            <listEntry value="23">23</listEntry>
+            <listEntry value="24">24</listEntry>
+            <listEntry value="25">25</listEntry>
+            <listEntry value="26">26</listEntry>
+            <listEntry value="27">27</listEntry>
+            <listEntry value="28">28</listEntry>
+            <listEntry value="29">29</listEntry>
+            <listEntry value="30">30</listEntry>
+            <listEntry value="31">31</listEntry>
+            <listEntry value="32">32</listEntry>
+            <listEntry value="33">33</listEntry>
+            <listEntry value="34">34</listEntry>
+            <listEntry value="35">35</listEntry>
+            <listEntry value="36">36</listEntry>
+            <listEntry value="37">37</listEntry>
+            <listEntry value="38">38</listEntry>
+            <listEntry value="39">39</listEntry>
+            <listEntry value="40">40</listEntry>
+            <listEntry value="41">41</listEntry>
+            <listEntry value="42">42</listEntry>
+            <listEntry value="43">43</listEntry>
+            <listEntry value="44">44</listEntry>
+            <listEntry value="45">45</listEntry>
+            <listEntry value="46">46</listEntry>
+            <listEntry value="47">47</listEntry>
+            <listEntry value="48">48</listEntry>
+            <listEntry value="49">49</listEntry>
+            <listEntry value="50">50</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.SizeField" title="Board Size">
+        <settingConfig type="list">            
+            <listEntry value="2">2</listEntry>
+            <listEntry value="3">3</listEntry>
+            <listEntry value="4">4</listEntry>
+            <listEntry value="5">5</listEntry>
+            <listEntry value="6">6</listEntry>
+            <listEntry value="7">7</listEntry>
+            <listEntry value="8">8</listEntry>
+            <listEntry value="9">9</listEntry>
+            <listEntry value="10">10</listEntry>
+            <listEntry value="11">11</listEntry>
+            <listEntry value="12">12</listEntry>
+            <listEntry value="13">13</listEntry>
+            <listEntry value="14">14</listEntry>
+            <listEntry value="15">15</listEntry>
+            <listEntry value="16">16</listEntry>
+        </settingConfig>
+    </setting>  
+
+    <setting propertyKey="@Properties.ShowTimer" title="Display Timer">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="@Properties.ShowSettingsButton" title="Display Settings Button">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="@Properties.UseTouchTap" title="Tap to Select">
+        <settingConfig type="boolean" />
+    </setting>
+
+    <setting propertyKey="@Properties.UseTouchHold" title="Long Press Flags">
+        <settingConfig type="boolean" />
+    </setting>
+</settings>

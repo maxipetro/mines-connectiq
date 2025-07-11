@@ -95,9 +95,7 @@ module Rez {
         } // system_icon_destructive__discard
 
         module system_icon_dark__hint_action_menu {
-            const filename as String = "/home/max/.Garmin/ConnectIQ/Devices/vivoactive6/system_icon_dark__hint_action_menu.svg";
-            const dithering as String = "none";
-            const packingFormat as String = "png";
+            const exclude as Boolean = true;
         } // system_icon_dark__hint_action_menu
 
         module prompt_size__title {
@@ -152,15 +150,11 @@ module Rez {
         } // prompt_color_dark__background
 
         module system_icon_destructive__hint_action_menu {
-            const filename as String = "/home/max/.Garmin/ConnectIQ/Devices/vivoactive6/system_icon_destructive__hint_action_menu.svg";
-            const dithering as String = "none";
-            const packingFormat as String = "png";
+            const exclude as Boolean = true;
         } // system_icon_destructive__hint_action_menu
 
         module system_loc__hint_action_menu {
-            const x as Number = 382;
-            const horizontalJustification as String = "center";
-            const y as Number = 156;
+            const exclude as Boolean = true;
         } // system_loc__hint_action_menu
 
         module confirmation_icon__hint_confirm {
@@ -437,9 +431,7 @@ module Rez {
         } // confirmation_icon__hint_reject
 
         module system_icon_light__hint_action_menu {
-            const filename as String = "/home/max/.Garmin/ConnectIQ/Devices/vivoactive6/system_icon_light__hint_action_menu.svg";
-            const dithering as String = "none";
-            const packingFormat as String = "png";
+            const exclude as Boolean = true;
         } // system_icon_light__hint_action_menu
 
         module system_icon_light__hint_button_right_middle {
@@ -560,9 +552,7 @@ module Rez {
         } // confirmation_loc__hint_delete
 
         module system_icon_positive__hint_action_menu {
-            const filename as String = "/home/max/.Garmin/ConnectIQ/Devices/vivoactive6/system_icon_positive__hint_action_menu.svg";
-            const dithering as String = "none";
-            const packingFormat as String = "png";
+            const exclude as Boolean = true;
         } // system_icon_positive__hint_action_menu
 
         module system_icon_positive__hint_button_right_middle {

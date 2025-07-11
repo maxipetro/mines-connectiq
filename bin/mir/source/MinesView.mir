@@ -60,7 +60,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_23_4_25_4_stop:
     }
     [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 35; @symbol_functiondef = [onUpdate,35,13,21]; @symbol_param<0> = [dc,35,22,24]; @symbol_param<0>_type<0> = [Dc,35,28,30]; ]
     function onUpdate(dc as Dc) as Void {
-_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
+_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start:
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 38 8 ]
         symbol [ View %tmp.2 38 8 12 ];
         %tmp.2 = getv ? :View;
@@ -86,7 +86,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         %tmp.11 = getv function %tmp.10 :update;
         invoke %tmp.10 %tmp.11();
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 43 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %n_cells.1 = local;
         symbol [ n_cells %n_cells.1 43 12 19 ];
         %tmp.12 = self;
@@ -114,7 +114,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         symbol [ screen_height ? 46 8 21 ];
         putv self :screen_height %tmp.21;
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 48 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %ratio.2 = local;
         symbol [ ratio %ratio.2 48 12 17 ];
         symbol [ screen_width %tmp.23 48 20 32 ];
@@ -124,7 +124,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         lputv %ratio.2 %tmp.25;
         symbol [ ratio %ratio.2 48 12 17 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 51 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %center_x.3 = local;
         symbol [ center_x %center_x.3 51 12 20 ];
         symbol [ screen_width %tmp.27 51 23 35 ];
@@ -134,7 +134,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         lputv %center_x.3 %tmp.29;
         symbol [ center_x %center_x.3 51 12 20 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 52 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %center_y.4 = local;
         symbol [ center_y %center_y.4 52 12 20 ];
         symbol [ screen_height %tmp.31 52 23 36 ];
@@ -144,7 +144,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         lputv %center_y.4 %tmp.33;
         symbol [ center_y %center_y.4 52 12 20 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 54 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %target_field_width.5 = local;
         symbol [ target_field_width %target_field_width.5 54 12 30 ];
         symbol [ Math %tmp.35 54 34 38 ];
@@ -164,7 +164,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         lputv %target_field_width.5 %tmp.45;
         symbol [ target_field_width %target_field_width.5 54 12 30 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 55 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %target_field_height.6 = local;
         symbol [ target_field_height %target_field_height.6 55 12 31 ];
         symbol [ Math %tmp.47 55 35 39 ];
@@ -221,7 +221,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         symbol [ position_y ? 65 8 18 ];
         putv self :position_y %tmp.78;
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 68 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %cursor_pos.7 = local;
         symbol [ cursor_pos %cursor_pos.7 68 12 22 ];
         %tmp.79 = self;
@@ -236,7 +236,7 @@ _home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start:
         lputv %cursor_pos.7 %tmp.84;
         symbol [ cursor_pos %cursor_pos.7 68 12 22 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 70 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop" ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop" ]
         %frame_width.8 = local;
         symbol [ frame_width %frame_width.8 70 12 23 ];
         symbol [ Math %tmp.86 70 26 30 ];
@@ -986,312 +986,946 @@ _home_max_git_mines_connectiq_source_MinesView_mc_75_8_171_8_for_end:
         %tmp.491 = getv ? :cell_size;
         invoke %tmp.468 %tmp.469(%tmp.478, %tmp.487, %tmp.489, %tmp.491);
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 179 8 ]
-        %tmp.492 = lgetv %dc;
-        symbol [ dc %tmp.492 179 8 10 ];
-        symbol [ setColor %tmp.493 179 11 19 ];
-        %tmp.493 = getv function %tmp.492 :setColor;
-        symbol [ Graphics %tmp.494 179 20 28 ];
-        %tmp.494 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.495 179 29 40 ];
-        %tmp.495 = getv %tmp.494 :COLOR_WHITE;
-        symbol [ Graphics %tmp.496 179 42 50 ];
-        %tmp.496 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.497 179 51 62 ];
-        %tmp.497 = getv %tmp.496 :COLOR_BLACK;
-        invoke %tmp.492 %tmp.493(%tmp.495, %tmp.497);
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 180 8 ]
-        %tmp.498 = lgetv %dc;
-        symbol [ dc %tmp.498 180 8 10 ];
-        symbol [ drawText %tmp.499 180 11 19 ];
-        %tmp.499 = getv function %tmp.498 :drawText;
-        %tmp.500 = lgetv %center_x.3;
-        symbol [ center_x %tmp.500 180 20 28 ];
-        symbol [ position_y %tmp.502 180 30 40 ];
-        %tmp.502 = getv ? :position_y;
-        symbol [ cell_size %tmp.504 180 43 52 ];
-        %tmp.504 = getv ? :cell_size;
-        %tmp.505 = lgetv %n_cells.1;
-        symbol [ n_cells %tmp.505 180 53 60 ];
-        %tmp.506 = mul %tmp.504 %tmp.505;
-        %tmp.507 = add %tmp.502 %tmp.506;
-        symbol [ Graphics %tmp.508 180 62 70 ];
-        %tmp.508 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.509 180 71 80 ];
-        %tmp.509 = getv %tmp.508 :FONT_TINY;
-        %tmp.510 = self;
-        symbol [ getApp %tmp.511 180 82 88 ];
-        %tmp.511 = getv function %tmp.510 :getApp;
-        %tmp.512 = invoke %tmp.510 %tmp.511();
-        symbol [ engine %tmp.513 180 91 97 ];
-        %tmp.513 = getv %tmp.512 :engine;
-        symbol [ getSecondsElapsed %tmp.514 180 98 115 ];
-        %tmp.514 = getv function %tmp.513 :getSecondsElapsed;
-        %tmp.515 = invoke %tmp.513 %tmp.514();
-        symbol [ Graphics %tmp.516 180 119 127 ];
+_home_max_git_mines_connectiq_source_MinesView_mc_179_8_183_8_if_stmt:
+        symbol [ Application %tmp.493 179 11 22 ];
+        %tmp.493 = getv ? :Application;
+        symbol [ Properties %tmp.494 179 23 33 ];
+        %tmp.494 = getv %tmp.493 :Properties;
+        symbol [ getValue %tmp.495 179 34 42 ];
+        %tmp.495 = getv function %tmp.494 :getValue;
+        %tmp.496 = "ShowTimer";
+        %tmp.497 = invoke %tmp.494 %tmp.495(%tmp.496);
+        %tmp.498 = true;
+        %tmp.499 = eq %tmp.497 %tmp.498;
+        bf %tmp.499 @_home_max_git_mines_connectiq_source_MinesView_mc_179_8_183_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_179_8_183_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_180_8_183_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 181 12 ]
+        %tmp.500 = lgetv %dc;
+        symbol [ dc %tmp.500 181 12 14 ];
+        symbol [ setColor %tmp.501 181 15 23 ];
+        %tmp.501 = getv function %tmp.500 :setColor;
+        symbol [ Graphics %tmp.502 181 24 32 ];
+        %tmp.502 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.503 181 33 44 ];
+        %tmp.503 = getv %tmp.502 :COLOR_WHITE;
+        symbol [ Graphics %tmp.504 181 46 54 ];
+        %tmp.504 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.505 181 55 66 ];
+        %tmp.505 = getv %tmp.504 :COLOR_BLACK;
+        invoke %tmp.500 %tmp.501(%tmp.503, %tmp.505);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 182 12 ]
+        %tmp.506 = lgetv %dc;
+        symbol [ dc %tmp.506 182 12 14 ];
+        symbol [ drawText %tmp.507 182 15 23 ];
+        %tmp.507 = getv function %tmp.506 :drawText;
+        %tmp.508 = lgetv %center_x.3;
+        symbol [ center_x %tmp.508 182 24 32 ];
+        symbol [ position_y %tmp.510 182 34 44 ];
+        %tmp.510 = getv ? :position_y;
+        symbol [ cell_size %tmp.512 182 47 56 ];
+        %tmp.512 = getv ? :cell_size;
+        %tmp.513 = lgetv %n_cells.1;
+        symbol [ n_cells %tmp.513 182 57 64 ];
+        %tmp.514 = mul %tmp.512 %tmp.513;
+        %tmp.515 = add %tmp.510 %tmp.514;
+        symbol [ Graphics %tmp.516 182 66 74 ];
         %tmp.516 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.517 180 128 147 ];
-        %tmp.517 = getv %tmp.516 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.498 %tmp.499(%tmp.500, %tmp.507, %tmp.509, %tmp.515, %tmp.517);
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 183 8 ]
-_home_max_git_mines_connectiq_source_MinesView_mc_183_8_189_8_if_stmt:
+        symbol [ FONT_TINY %tmp.517 182 75 84 ];
+        %tmp.517 = getv %tmp.516 :FONT_TINY;
         %tmp.518 = self;
-        symbol [ getApp %tmp.519 183 11 17 ];
+        symbol [ getApp %tmp.519 182 86 92 ];
         %tmp.519 = getv function %tmp.518 :getApp;
         %tmp.520 = invoke %tmp.518 %tmp.519();
-        symbol [ engine %tmp.521 183 20 26 ];
+        symbol [ engine %tmp.521 182 95 101 ];
         %tmp.521 = getv %tmp.520 :engine;
-        symbol [ getStatus %tmp.522 183 27 36 ];
-        %tmp.522 = getv function %tmp.521 :getStatus;
+        symbol [ getSecondsElapsed %tmp.522 182 102 119 ];
+        %tmp.522 = getv function %tmp.521 :getSecondsElapsed;
         %tmp.523 = invoke %tmp.521 %tmp.522();
-        symbol [ STATUS_LOST %tmp.525 183 42 53 ];
-        %tmp.525 = getv ? :STATUS_LOST;
-        %tmp.526 = eq %tmp.523 %tmp.525;
-        bf %tmp.526 @_home_max_git_mines_connectiq_source_MinesView_mc_183_8_189_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_183_8_189_8_if_true:
-_home_max_git_mines_connectiq_source_MinesView_mc_184_8_189_8_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 186 12 ]
-        %tmp.527 = lgetv %dc;
-        symbol [ dc %tmp.527 186 12 14 ];
-        symbol [ setColor %tmp.528 186 15 23 ];
-        %tmp.528 = getv function %tmp.527 :setColor;
-        symbol [ Graphics %tmp.529 186 24 32 ];
-        %tmp.529 = getm $.Toybox.Graphics;
-        symbol [ COLOR_RED %tmp.530 186 33 42 ];
-        %tmp.530 = getv %tmp.529 :COLOR_RED;
-        symbol [ Graphics %tmp.531 186 44 52 ];
-        %tmp.531 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.532 186 53 64 ];
-        %tmp.532 = getv %tmp.531 :COLOR_BLACK;
-        invoke %tmp.527 %tmp.528(%tmp.530, %tmp.532);
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 187 12 ]
-        %tmp.533 = lgetv %dc;
-        symbol [ dc %tmp.533 187 12 14 ];
-        symbol [ drawText %tmp.534 187 15 23 ];
-        %tmp.534 = getv function %tmp.533 :drawText;
-        %tmp.535 = lgetv %center_x.3;
-        symbol [ center_x %tmp.535 187 24 32 ];
-        %tmp.536 = 10;
-        symbol [ Graphics %tmp.537 187 39 47 ];
-        %tmp.537 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.538 187 48 57 ];
-        %tmp.538 = getv %tmp.537 :FONT_TINY;
-        %tmp.539 = "Lost!";
-        symbol [ Graphics %tmp.540 187 66 74 ];
-        %tmp.540 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.541 187 75 94 ];
-        %tmp.541 = getv %tmp.540 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.533 %tmp.534(%tmp.535, %tmp.536, %tmp.538, %tmp.539, %tmp.541);
-_home_max_git_mines_connectiq_source_MinesView_mc_184_8_189_8_stop:
-        goto @_home_max_git_mines_connectiq_source_MinesView_mc_183_8_189_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_183_8_189_8_if_end:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 191 8 ]
-_home_max_git_mines_connectiq_source_MinesView_mc_191_8_196_8_if_stmt:
-        %tmp.542 = self;
-        symbol [ getApp %tmp.543 191 11 17 ];
-        %tmp.543 = getv function %tmp.542 :getApp;
-        %tmp.544 = invoke %tmp.542 %tmp.543();
-        symbol [ engine %tmp.545 191 20 26 ];
-        %tmp.545 = getv %tmp.544 :engine;
-        symbol [ getStatus %tmp.546 191 27 36 ];
-        %tmp.546 = getv function %tmp.545 :getStatus;
-        %tmp.547 = invoke %tmp.545 %tmp.546();
-        symbol [ STATUS_WON %tmp.549 191 42 52 ];
-        %tmp.549 = getv ? :STATUS_WON;
-        %tmp.550 = eq %tmp.547 %tmp.549;
-        bf %tmp.550 @_home_max_git_mines_connectiq_source_MinesView_mc_191_8_196_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_191_8_196_8_if_true:
-_home_max_git_mines_connectiq_source_MinesView_mc_192_8_196_8_start:
+        symbol [ Graphics %tmp.524 182 123 131 ];
+        %tmp.524 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.525 182 132 151 ];
+        %tmp.525 = getv %tmp.524 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.506 %tmp.507(%tmp.508, %tmp.515, %tmp.517, %tmp.523, %tmp.525);
+_home_max_git_mines_connectiq_source_MinesView_mc_180_8_183_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_179_8_183_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_179_8_183_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 186 8 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_186_8_243_8_if_stmt:
+        symbol [ Application %tmp.527 186 11 22 ];
+        %tmp.527 = getv ? :Application;
+        symbol [ Properties %tmp.528 186 23 33 ];
+        %tmp.528 = getv %tmp.527 :Properties;
+        symbol [ getValue %tmp.529 186 34 42 ];
+        %tmp.529 = getv function %tmp.528 :getValue;
+        %tmp.530 = "ShowSettingsButton";
+        %tmp.531 = invoke %tmp.528 %tmp.529(%tmp.530);
+        %tmp.532 = true;
+        %tmp.533 = eq %tmp.531 %tmp.532;
+        bf %tmp.533 @_home_max_git_mines_connectiq_source_MinesView_mc_186_8_243_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_186_8_243_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 188 12 ]
+        %tmp.534 = lgetv %dc;
+        symbol [ dc %tmp.534 188 12 14 ];
+        symbol [ setColor %tmp.535 188 15 23 ];
+        %tmp.535 = getv function %tmp.534 :setColor;
+        symbol [ Graphics %tmp.536 188 24 32 ];
+        %tmp.536 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.537 188 33 44 ];
+        %tmp.537 = getv %tmp.536 :COLOR_WHITE;
+        symbol [ Graphics %tmp.538 188 46 54 ];
+        %tmp.538 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.539 188 55 66 ];
+        %tmp.539 = getv %tmp.538 :COLOR_BLACK;
+        invoke %tmp.534 %tmp.535(%tmp.537, %tmp.539);
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 193 12 ]
-        %tmp.551 = lgetv %dc;
-        symbol [ dc %tmp.551 193 12 14 ];
-        symbol [ setColor %tmp.552 193 15 23 ];
-        %tmp.552 = getv function %tmp.551 :setColor;
-        symbol [ Graphics %tmp.553 193 24 32 ];
-        %tmp.553 = getm $.Toybox.Graphics;
-        symbol [ COLOR_GREEN %tmp.554 193 33 44 ];
-        %tmp.554 = getv %tmp.553 :COLOR_GREEN;
-        symbol [ Graphics %tmp.555 193 46 54 ];
-        %tmp.555 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.556 193 55 66 ];
-        %tmp.556 = getv %tmp.555 :COLOR_BLACK;
-        invoke %tmp.551 %tmp.552(%tmp.554, %tmp.556);
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %outerRadius.16 = local;
+        symbol [ outerRadius %outerRadius.16 193 16 27 ];
+        %tmp.540 = 10;
+        lputv %outerRadius.16 %tmp.540;
+        symbol [ outerRadius %outerRadius.16 193 16 27 ];
 [ "/home/max/git/mines-connectiq/source/MinesView.mc" 194 12 ]
-        %tmp.557 = lgetv %dc;
-        symbol [ dc %tmp.557 194 12 14 ];
-        symbol [ drawText %tmp.558 194 15 23 ];
-        %tmp.558 = getv function %tmp.557 :drawText;
-        %tmp.559 = lgetv %center_x.3;
-        symbol [ center_x %tmp.559 194 24 32 ];
-        %tmp.560 = 10;
-        symbol [ Graphics %tmp.561 194 38 46 ];
-        %tmp.561 = getm $.Toybox.Graphics;
-        symbol [ FONT_TINY %tmp.562 194 47 56 ];
-        %tmp.562 = getv %tmp.561 :FONT_TINY;
-        %tmp.563 = "Won!";
-        symbol [ Graphics %tmp.564 194 64 72 ];
-        %tmp.564 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.565 194 73 92 ];
-        %tmp.565 = getv %tmp.564 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.557 %tmp.558(%tmp.559, %tmp.560, %tmp.562, %tmp.563, %tmp.565);
-_home_max_git_mines_connectiq_source_MinesView_mc_192_8_196_8_stop:
-        goto @_home_max_git_mines_connectiq_source_MinesView_mc_191_8_196_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_191_8_196_8_if_end:
-_home_max_git_mines_connectiq_source_MinesView_mc_36_4_198_4_stop:
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %innerRadius.17 = local;
+        symbol [ innerRadius %innerRadius.17 194 16 27 ];
+        %tmp.541 = 4;
+        lputv %innerRadius.17 %tmp.541;
+        symbol [ innerRadius %innerRadius.17 194 16 27 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 195 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %toothWidth.18 = local;
+        symbol [ toothWidth %toothWidth.18 195 16 26 ];
+        %tmp.542 = 3;
+        lputv %toothWidth.18 %tmp.542;
+        symbol [ toothWidth %toothWidth.18 195 16 26 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 196 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %toothLength.19 = local;
+        symbol [ toothLength %toothLength.19 196 16 27 ];
+        %tmp.543 = 5;
+        lputv %toothLength.19 %tmp.543;
+        symbol [ toothLength %toothLength.19 196 16 27 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 197 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %numTeeth.20 = local;
+        symbol [ numTeeth %numTeeth.20 197 16 24 ];
+        %tmp.544 = 8;
+        lputv %numTeeth.20 %tmp.544;
+        symbol [ numTeeth %numTeeth.20 197 16 24 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 199 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %iconX.21 = local;
+        symbol [ iconX %iconX.21 199 16 21 ];
+        %tmp.545 = lgetv %center_x.3;
+        symbol [ center_x %tmp.545 199 24 32 ];
+        lputv %iconX.21 %tmp.545;
+        symbol [ iconX %iconX.21 199 16 21 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 201 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop" ]
+        %iconY.22 = local;
+        symbol [ iconY %iconY.22 201 16 21 ];
+        %tmp.546 = lgetv %center_y.4;
+        symbol [ center_y %tmp.546 201 25 33 ];
+        symbol [ cell_size %tmp.548 201 37 46 ];
+        %tmp.548 = getv ? :cell_size;
+        %tmp.549 = lgetv %n_cells.1;
+        symbol [ n_cells %tmp.549 201 47 54 ];
+        %tmp.550 = mul %tmp.548 %tmp.549;
+        %tmp.551 = 2;
+        %tmp.552 = div %tmp.550 %tmp.551;
+        %tmp.553 = sub %tmp.546 %tmp.552;
+        %tmp.554 = 2;
+        %tmp.555 = div %tmp.553 %tmp.554;
+        lputv %iconY.22 %tmp.555;
+        symbol [ iconY %iconY.22 201 16 21 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 204 12 ]
+        %tmp.556 = lgetv %dc;
+        symbol [ dc %tmp.556 204 12 14 ];
+        symbol [ setColor %tmp.557 204 15 23 ];
+        %tmp.557 = getv function %tmp.556 :setColor;
+        symbol [ Graphics %tmp.558 204 24 32 ];
+        %tmp.558 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.559 204 33 44 ];
+        %tmp.559 = getv %tmp.558 :COLOR_WHITE;
+        symbol [ Graphics %tmp.560 204 46 54 ];
+        %tmp.560 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.561 204 55 72 ];
+        %tmp.561 = getv %tmp.560 :COLOR_TRANSPARENT;
+        invoke %tmp.556 %tmp.557(%tmp.559, %tmp.561);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 207 12 ]
+        %tmp.562 = lgetv %dc;
+        symbol [ dc %tmp.562 207 12 14 ];
+        symbol [ drawCircle %tmp.563 207 15 25 ];
+        %tmp.563 = getv function %tmp.562 :drawCircle;
+        %tmp.564 = lgetv %iconX.21;
+        symbol [ iconX %tmp.564 207 26 31 ];
+        %tmp.565 = lgetv %iconY.22;
+        symbol [ iconY %tmp.565 207 33 38 ];
+        %tmp.566 = lgetv %outerRadius.16;
+        symbol [ outerRadius %tmp.566 207 40 51 ];
+        invoke %tmp.562 %tmp.563(%tmp.564, %tmp.565, %tmp.566);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 210 12 ]
+        %tmp.567 = lgetv %dc;
+        symbol [ dc %tmp.567 210 12 14 ];
+        symbol [ drawCircle %tmp.568 210 15 25 ];
+        %tmp.568 = getv function %tmp.567 :drawCircle;
+        %tmp.569 = lgetv %iconX.21;
+        symbol [ iconX %tmp.569 210 26 31 ];
+        %tmp.570 = lgetv %iconY.22;
+        symbol [ iconY %tmp.570 210 33 38 ];
+        %tmp.571 = lgetv %innerRadius.17;
+        symbol [ innerRadius %tmp.571 210 40 51 ];
+        invoke %tmp.567 %tmp.568(%tmp.569, %tmp.570, %tmp.571);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 213 12 ]
+        for @_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_test @_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_incr @_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_init:
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_begin" "_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_end" ]
+        %i.23 = local;
+        symbol [ i %i.23 213 21 22 ];
+        %tmp.572 = 0;
+        lputv %i.23 %tmp.572;
+        symbol [ i %i.23 213 21 22 ];
+_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_test:
+        %tmp.573 = lgetv %i.23;
+        symbol [ i %tmp.573 213 28 29 ];
+        %tmp.574 = lgetv %numTeeth.20;
+        symbol [ numTeeth %tmp.574 213 32 40 ];
+        %tmp.575 = lt %tmp.573 %tmp.574;
+        bf %tmp.575 @_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_begin:
+_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 215 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %angle.24 = local;
+        symbol [ angle %angle.24 215 20 25 ];
+        %tmp.576 = 2;
+        symbol [ Math %tmp.578 215 33 37 ];
+        %tmp.578 = getv ? :Math;
+        symbol [ PI %tmp.579 215 38 40 ];
+        %tmp.579 = getv %tmp.578 :PI;
+        %tmp.580 = mul %tmp.576 %tmp.579;
+        %tmp.581 = lgetv %numTeeth.20;
+        symbol [ numTeeth %tmp.581 215 43 51 ];
+        %tmp.582 = div %tmp.580 %tmp.581;
+        %tmp.583 = lgetv %i.23;
+        symbol [ i %tmp.583 215 55 56 ];
+        %tmp.584 = mul %tmp.582 %tmp.583;
+        lputv %angle.24 %tmp.584;
+        symbol [ angle %angle.24 215 20 25 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 218 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %midX.25 = local;
+        symbol [ midX %midX.25 218 20 24 ];
+        %tmp.585 = lgetv %iconX.21;
+        symbol [ iconX %tmp.585 218 27 32 ];
+        %tmp.586 = lgetv %outerRadius.16;
+        symbol [ outerRadius %tmp.586 218 36 47 ];
+        %tmp.587 = lgetv %toothLength.19;
+        symbol [ toothLength %tmp.587 218 50 61 ];
+        %tmp.588 = 2;
+        %tmp.589 = div %tmp.587 %tmp.588;
+        %tmp.590 = add %tmp.586 %tmp.589;
+        symbol [ Math %tmp.592 218 69 73 ];
+        %tmp.592 = getv ? :Math;
+        symbol [ cos %tmp.593 218 74 77 ];
+        %tmp.593 = getv function %tmp.592 :cos;
+        %tmp.594 = lgetv %angle.24;
+        symbol [ angle %tmp.594 218 78 83 ];
+        %tmp.595 = invoke %tmp.592 %tmp.593(%tmp.594);
+        %tmp.596 = mul %tmp.590 %tmp.595;
+        %tmp.597 = add %tmp.585 %tmp.596;
+        lputv %midX.25 %tmp.597;
+        symbol [ midX %midX.25 218 20 24 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 219 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %midY.26 = local;
+        symbol [ midY %midY.26 219 20 24 ];
+        %tmp.598 = lgetv %iconY.22;
+        symbol [ iconY %tmp.598 219 27 32 ];
+        %tmp.599 = lgetv %outerRadius.16;
+        symbol [ outerRadius %tmp.599 219 36 47 ];
+        %tmp.600 = lgetv %toothLength.19;
+        symbol [ toothLength %tmp.600 219 50 61 ];
+        %tmp.601 = 2;
+        %tmp.602 = div %tmp.600 %tmp.601;
+        %tmp.603 = add %tmp.599 %tmp.602;
+        symbol [ Math %tmp.605 219 69 73 ];
+        %tmp.605 = getv ? :Math;
+        symbol [ sin %tmp.606 219 74 77 ];
+        %tmp.606 = getv function %tmp.605 :sin;
+        %tmp.607 = lgetv %angle.24;
+        symbol [ angle %tmp.607 219 78 83 ];
+        %tmp.608 = invoke %tmp.605 %tmp.606(%tmp.607);
+        %tmp.609 = mul %tmp.603 %tmp.608;
+        %tmp.610 = add %tmp.598 %tmp.609;
+        lputv %midY.26 %tmp.610;
+        symbol [ midY %midY.26 219 20 24 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 222 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %dx.27 = local;
+        symbol [ dx %dx.27 222 20 22 ];
+        symbol [ Math %tmp.612 222 25 29 ];
+        %tmp.612 = getv ? :Math;
+        symbol [ cos %tmp.613 222 30 33 ];
+        %tmp.613 = getv function %tmp.612 :cos;
+        %tmp.614 = lgetv %angle.24;
+        symbol [ angle %tmp.614 222 34 39 ];
+        %tmp.615 = invoke %tmp.612 %tmp.613(%tmp.614);
+        %tmp.616 = lgetv %toothLength.19;
+        symbol [ toothLength %tmp.616 222 44 55 ];
+        %tmp.617 = 2;
+        %tmp.618 = div %tmp.616 %tmp.617;
+        %tmp.619 = mul %tmp.615 %tmp.618;
+        lputv %dx.27 %tmp.619;
+        symbol [ dx %dx.27 222 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 223 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %dy.28 = local;
+        symbol [ dy %dy.28 223 20 22 ];
+        symbol [ Math %tmp.621 223 25 29 ];
+        %tmp.621 = getv ? :Math;
+        symbol [ sin %tmp.622 223 30 33 ];
+        %tmp.622 = getv function %tmp.621 :sin;
+        %tmp.623 = lgetv %angle.24;
+        symbol [ angle %tmp.623 223 34 39 ];
+        %tmp.624 = invoke %tmp.621 %tmp.622(%tmp.623);
+        %tmp.625 = lgetv %toothLength.19;
+        symbol [ toothLength %tmp.625 223 44 55 ];
+        %tmp.626 = 2;
+        %tmp.627 = div %tmp.625 %tmp.626;
+        %tmp.628 = mul %tmp.624 %tmp.627;
+        lputv %dy.28 %tmp.628;
+        symbol [ dy %dy.28 223 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 224 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %px.29 = local;
+        symbol [ px %px.29 224 20 22 ];
+        symbol [ Math %tmp.630 224 25 29 ];
+        %tmp.630 = getv ? :Math;
+        symbol [ sin %tmp.631 224 30 33 ];
+        %tmp.631 = getv function %tmp.630 :sin;
+        %tmp.632 = lgetv %angle.24;
+        symbol [ angle %tmp.632 224 34 39 ];
+        %tmp.633 = invoke %tmp.630 %tmp.631(%tmp.632);
+        %tmp.634 = lgetv %toothWidth.18;
+        symbol [ toothWidth %tmp.634 224 44 54 ];
+        %tmp.635 = 2;
+        %tmp.636 = div %tmp.634 %tmp.635;
+        %tmp.637 = mul %tmp.633 %tmp.636;
+        lputv %px.29 %tmp.637;
+        symbol [ px %px.29 224 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 225 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %py.30 = local;
+        symbol [ py %py.30 225 20 22 ];
+        symbol [ Math %tmp.639 225 26 30 ];
+        %tmp.639 = getv ? :Math;
+        symbol [ cos %tmp.640 225 31 34 ];
+        %tmp.640 = getv function %tmp.639 :cos;
+        %tmp.641 = lgetv %angle.24;
+        symbol [ angle %tmp.641 225 35 40 ];
+        %tmp.642 = invoke %tmp.639 %tmp.640(%tmp.641);
+        %tmp.643 = sub 0 %tmp.642;
+        %tmp.644 = lgetv %toothWidth.18;
+        symbol [ toothWidth %tmp.644 225 45 55 ];
+        %tmp.645 = 2;
+        %tmp.646 = div %tmp.644 %tmp.645;
+        %tmp.647 = mul %tmp.643 %tmp.646;
+        lputv %py.30 %tmp.647;
+        symbol [ py %py.30 225 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 228 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %x1.31 = local;
+        symbol [ x1 %x1.31 228 20 22 ];
+        %tmp.648 = lgetv %midX.25;
+        symbol [ midX %tmp.648 228 25 29 ];
+        %tmp.649 = lgetv %dx.27;
+        symbol [ dx %tmp.649 228 32 34 ];
+        %tmp.650 = sub %tmp.648 %tmp.649;
+        %tmp.651 = lgetv %px.29;
+        symbol [ px %tmp.651 228 37 39 ];
+        %tmp.652 = sub %tmp.650 %tmp.651;
+        lputv %x1.31 %tmp.652;
+        symbol [ x1 %x1.31 228 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 229 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %y1.32 = local;
+        symbol [ y1 %y1.32 229 20 22 ];
+        %tmp.653 = lgetv %midY.26;
+        symbol [ midY %tmp.653 229 25 29 ];
+        %tmp.654 = lgetv %dy.28;
+        symbol [ dy %tmp.654 229 32 34 ];
+        %tmp.655 = sub %tmp.653 %tmp.654;
+        %tmp.656 = lgetv %py.30;
+        symbol [ py %tmp.656 229 37 39 ];
+        %tmp.657 = sub %tmp.655 %tmp.656;
+        lputv %y1.32 %tmp.657;
+        symbol [ y1 %y1.32 229 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 230 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %x2.33 = local;
+        symbol [ x2 %x2.33 230 20 22 ];
+        %tmp.658 = lgetv %midX.25;
+        symbol [ midX %tmp.658 230 25 29 ];
+        %tmp.659 = lgetv %dx.27;
+        symbol [ dx %tmp.659 230 32 34 ];
+        %tmp.660 = sub %tmp.658 %tmp.659;
+        %tmp.661 = lgetv %px.29;
+        symbol [ px %tmp.661 230 37 39 ];
+        %tmp.662 = add %tmp.660 %tmp.661;
+        lputv %x2.33 %tmp.662;
+        symbol [ x2 %x2.33 230 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 231 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %y2.34 = local;
+        symbol [ y2 %y2.34 231 20 22 ];
+        %tmp.663 = lgetv %midY.26;
+        symbol [ midY %tmp.663 231 25 29 ];
+        %tmp.664 = lgetv %dy.28;
+        symbol [ dy %tmp.664 231 32 34 ];
+        %tmp.665 = sub %tmp.663 %tmp.664;
+        %tmp.666 = lgetv %py.30;
+        symbol [ py %tmp.666 231 37 39 ];
+        %tmp.667 = add %tmp.665 %tmp.666;
+        lputv %y2.34 %tmp.667;
+        symbol [ y2 %y2.34 231 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 232 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %x3.35 = local;
+        symbol [ x3 %x3.35 232 20 22 ];
+        %tmp.668 = lgetv %midX.25;
+        symbol [ midX %tmp.668 232 25 29 ];
+        %tmp.669 = lgetv %dx.27;
+        symbol [ dx %tmp.669 232 32 34 ];
+        %tmp.670 = add %tmp.668 %tmp.669;
+        %tmp.671 = lgetv %px.29;
+        symbol [ px %tmp.671 232 37 39 ];
+        %tmp.672 = add %tmp.670 %tmp.671;
+        lputv %x3.35 %tmp.672;
+        symbol [ x3 %x3.35 232 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 233 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %y3.36 = local;
+        symbol [ y3 %y3.36 233 20 22 ];
+        %tmp.673 = lgetv %midY.26;
+        symbol [ midY %tmp.673 233 25 29 ];
+        %tmp.674 = lgetv %dy.28;
+        symbol [ dy %tmp.674 233 32 34 ];
+        %tmp.675 = add %tmp.673 %tmp.674;
+        %tmp.676 = lgetv %py.30;
+        symbol [ py %tmp.676 233 37 39 ];
+        %tmp.677 = add %tmp.675 %tmp.676;
+        lputv %y3.36 %tmp.677;
+        symbol [ y3 %y3.36 233 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 234 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %x4.37 = local;
+        symbol [ x4 %x4.37 234 20 22 ];
+        %tmp.678 = lgetv %midX.25;
+        symbol [ midX %tmp.678 234 25 29 ];
+        %tmp.679 = lgetv %dx.27;
+        symbol [ dx %tmp.679 234 32 34 ];
+        %tmp.680 = add %tmp.678 %tmp.679;
+        %tmp.681 = lgetv %px.29;
+        symbol [ px %tmp.681 234 37 39 ];
+        %tmp.682 = sub %tmp.680 %tmp.681;
+        lputv %x4.37 %tmp.682;
+        symbol [ x4 %x4.37 234 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 235 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop" ]
+        %y4.38 = local;
+        symbol [ y4 %y4.38 235 20 22 ];
+        %tmp.683 = lgetv %midY.26;
+        symbol [ midY %tmp.683 235 25 29 ];
+        %tmp.684 = lgetv %dy.28;
+        symbol [ dy %tmp.684 235 32 34 ];
+        %tmp.685 = add %tmp.683 %tmp.684;
+        %tmp.686 = lgetv %py.30;
+        symbol [ py %tmp.686 235 37 39 ];
+        %tmp.687 = sub %tmp.685 %tmp.686;
+        lputv %y4.38 %tmp.687;
+        symbol [ y4 %y4.38 235 20 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 238 16 ]
+        %tmp.688 = lgetv %dc;
+        symbol [ dc %tmp.688 238 16 18 ];
+        symbol [ drawLine %tmp.689 238 19 27 ];
+        %tmp.689 = getv function %tmp.688 :drawLine;
+        %tmp.690 = lgetv %x1.31;
+        symbol [ x1 %tmp.690 238 28 30 ];
+        %tmp.691 = lgetv %y1.32;
+        symbol [ y1 %tmp.691 238 32 34 ];
+        %tmp.692 = lgetv %x2.33;
+        symbol [ x2 %tmp.692 238 36 38 ];
+        %tmp.693 = lgetv %y2.34;
+        symbol [ y2 %tmp.693 238 40 42 ];
+        invoke %tmp.688 %tmp.689(%tmp.690, %tmp.691, %tmp.692, %tmp.693);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 239 16 ]
+        %tmp.694 = lgetv %dc;
+        symbol [ dc %tmp.694 239 16 18 ];
+        symbol [ drawLine %tmp.695 239 19 27 ];
+        %tmp.695 = getv function %tmp.694 :drawLine;
+        %tmp.696 = lgetv %x2.33;
+        symbol [ x2 %tmp.696 239 28 30 ];
+        %tmp.697 = lgetv %y2.34;
+        symbol [ y2 %tmp.697 239 32 34 ];
+        %tmp.698 = lgetv %x3.35;
+        symbol [ x3 %tmp.698 239 36 38 ];
+        %tmp.699 = lgetv %y3.36;
+        symbol [ y3 %tmp.699 239 40 42 ];
+        invoke %tmp.694 %tmp.695(%tmp.696, %tmp.697, %tmp.698, %tmp.699);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 240 16 ]
+        %tmp.700 = lgetv %dc;
+        symbol [ dc %tmp.700 240 16 18 ];
+        symbol [ drawLine %tmp.701 240 19 27 ];
+        %tmp.701 = getv function %tmp.700 :drawLine;
+        %tmp.702 = lgetv %x3.35;
+        symbol [ x3 %tmp.702 240 28 30 ];
+        %tmp.703 = lgetv %y3.36;
+        symbol [ y3 %tmp.703 240 32 34 ];
+        %tmp.704 = lgetv %x4.37;
+        symbol [ x4 %tmp.704 240 36 38 ];
+        %tmp.705 = lgetv %y4.38;
+        symbol [ y4 %tmp.705 240 40 42 ];
+        invoke %tmp.700 %tmp.701(%tmp.702, %tmp.703, %tmp.704, %tmp.705);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 241 16 ]
+        %tmp.706 = lgetv %dc;
+        symbol [ dc %tmp.706 241 16 18 ];
+        symbol [ drawLine %tmp.707 241 19 27 ];
+        %tmp.707 = getv function %tmp.706 :drawLine;
+        %tmp.708 = lgetv %x4.37;
+        symbol [ x4 %tmp.708 241 28 30 ];
+        %tmp.709 = lgetv %y4.38;
+        symbol [ y4 %tmp.709 241 32 34 ];
+        %tmp.710 = lgetv %x1.31;
+        symbol [ x1 %tmp.710 241 36 38 ];
+        %tmp.711 = lgetv %y1.32;
+        symbol [ y1 %tmp.711 241 40 42 ];
+        invoke %tmp.706 %tmp.707(%tmp.708, %tmp.709, %tmp.710, %tmp.711);
+_home_max_git_mines_connectiq_source_MinesView_mc_214_12_242_12_stop:
+_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_incr:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 213 ]
+        %tmp.714 = lgetv %i.23;
+        symbol [ i %tmp.714 213 42 43 ];
+        %tmp.715 = add %tmp.714 1;
+        lputv %i.23 %tmp.715;
+        symbol [ i %i.23 213 42 43 ];
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_test;
+_home_max_git_mines_connectiq_source_MinesView_mc_213_12_242_12_for_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_187_8_243_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_186_8_243_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_186_8_243_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 246 8 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_246_8_252_8_if_stmt:
+        %tmp.716 = self;
+        symbol [ getApp %tmp.717 246 11 17 ];
+        %tmp.717 = getv function %tmp.716 :getApp;
+        %tmp.718 = invoke %tmp.716 %tmp.717();
+        symbol [ engine %tmp.719 246 20 26 ];
+        %tmp.719 = getv %tmp.718 :engine;
+        symbol [ getStatus %tmp.720 246 27 36 ];
+        %tmp.720 = getv function %tmp.719 :getStatus;
+        %tmp.721 = invoke %tmp.719 %tmp.720();
+        symbol [ STATUS_LOST %tmp.723 246 42 53 ];
+        %tmp.723 = getv ? :STATUS_LOST;
+        %tmp.724 = eq %tmp.721 %tmp.723;
+        bf %tmp.724 @_home_max_git_mines_connectiq_source_MinesView_mc_246_8_252_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_246_8_252_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_247_8_252_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 249 12 ]
+        %tmp.725 = lgetv %dc;
+        symbol [ dc %tmp.725 249 12 14 ];
+        symbol [ setColor %tmp.726 249 15 23 ];
+        %tmp.726 = getv function %tmp.725 :setColor;
+        symbol [ Graphics %tmp.727 249 24 32 ];
+        %tmp.727 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.728 249 33 42 ];
+        %tmp.728 = getv %tmp.727 :COLOR_RED;
+        symbol [ Graphics %tmp.729 249 44 52 ];
+        %tmp.729 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.730 249 53 64 ];
+        %tmp.730 = getv %tmp.729 :COLOR_BLACK;
+        invoke %tmp.725 %tmp.726(%tmp.728, %tmp.730);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 250 12 ]
+        %tmp.731 = lgetv %dc;
+        symbol [ dc %tmp.731 250 12 14 ];
+        symbol [ drawText %tmp.732 250 15 23 ];
+        %tmp.732 = getv function %tmp.731 :drawText;
+        %tmp.733 = lgetv %center_x.3;
+        symbol [ center_x %tmp.733 250 24 32 ];
+        %tmp.734 = 10;
+        symbol [ Graphics %tmp.735 250 39 47 ];
+        %tmp.735 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.736 250 48 57 ];
+        %tmp.736 = getv %tmp.735 :FONT_TINY;
+        %tmp.737 = "Lost!";
+        symbol [ Graphics %tmp.738 250 66 74 ];
+        %tmp.738 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.739 250 75 94 ];
+        %tmp.739 = getv %tmp.738 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.731 %tmp.732(%tmp.733, %tmp.734, %tmp.736, %tmp.737, %tmp.739);
+_home_max_git_mines_connectiq_source_MinesView_mc_247_8_252_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_246_8_252_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_246_8_252_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 254 8 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_254_8_259_8_if_stmt:
+        %tmp.740 = self;
+        symbol [ getApp %tmp.741 254 11 17 ];
+        %tmp.741 = getv function %tmp.740 :getApp;
+        %tmp.742 = invoke %tmp.740 %tmp.741();
+        symbol [ engine %tmp.743 254 20 26 ];
+        %tmp.743 = getv %tmp.742 :engine;
+        symbol [ getStatus %tmp.744 254 27 36 ];
+        %tmp.744 = getv function %tmp.743 :getStatus;
+        %tmp.745 = invoke %tmp.743 %tmp.744();
+        symbol [ STATUS_WON %tmp.747 254 42 52 ];
+        %tmp.747 = getv ? :STATUS_WON;
+        %tmp.748 = eq %tmp.745 %tmp.747;
+        bf %tmp.748 @_home_max_git_mines_connectiq_source_MinesView_mc_254_8_259_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_254_8_259_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_255_8_259_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 256 12 ]
+        %tmp.749 = lgetv %dc;
+        symbol [ dc %tmp.749 256 12 14 ];
+        symbol [ setColor %tmp.750 256 15 23 ];
+        %tmp.750 = getv function %tmp.749 :setColor;
+        symbol [ Graphics %tmp.751 256 24 32 ];
+        %tmp.751 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.752 256 33 44 ];
+        %tmp.752 = getv %tmp.751 :COLOR_GREEN;
+        symbol [ Graphics %tmp.753 256 46 54 ];
+        %tmp.753 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.754 256 55 66 ];
+        %tmp.754 = getv %tmp.753 :COLOR_BLACK;
+        invoke %tmp.749 %tmp.750(%tmp.752, %tmp.754);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 257 12 ]
+        %tmp.755 = lgetv %dc;
+        symbol [ dc %tmp.755 257 12 14 ];
+        symbol [ drawText %tmp.756 257 15 23 ];
+        %tmp.756 = getv function %tmp.755 :drawText;
+        %tmp.757 = lgetv %center_x.3;
+        symbol [ center_x %tmp.757 257 24 32 ];
+        %tmp.758 = 10;
+        symbol [ Graphics %tmp.759 257 38 46 ];
+        %tmp.759 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.760 257 47 56 ];
+        %tmp.760 = getv %tmp.759 :FONT_TINY;
+        %tmp.761 = "Won!";
+        symbol [ Graphics %tmp.762 257 64 72 ];
+        %tmp.762 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.763 257 73 92 ];
+        %tmp.763 = getv %tmp.762 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.755 %tmp.756(%tmp.757, %tmp.758, %tmp.760, %tmp.761, %tmp.763);
+_home_max_git_mines_connectiq_source_MinesView_mc_255_8_259_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_254_8_259_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_254_8_259_8_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_36_4_261_4_stop:
     }
-    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 200; @symbol_functiondef = [handleTap,200,20,29]; @symbol_param<0> = [x,200,30,31]; @symbol_param<1> = [y,200,33,34]; ]
+    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 263; @symbol_functiondef = [handleTap,263,20,29]; @symbol_param<0> = [x,263,30,31]; @symbol_param<1> = [y,263,33,34]; ]
     public
     function handleTap(x, y) {
-_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 202 9 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_stop" ]
+_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 265 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_stop" ]
         %n_cells.1 = local;
-        symbol [ n_cells %n_cells.1 202 13 20 ];
+        symbol [ n_cells %n_cells.1 265 12 19 ];
         %tmp.1 = self;
-        symbol [ getApp %tmp.2 202 23 29 ];
+        symbol [ getApp %tmp.2 265 22 28 ];
         %tmp.2 = getv function %tmp.1 :getApp;
         %tmp.3 = invoke %tmp.1 %tmp.2();
-        symbol [ n_cells %tmp.4 202 32 39 ];
+        symbol [ n_cells %tmp.4 265 31 38 ];
         %tmp.4 = getv %tmp.3 :n_cells;
         lputv %n_cells.1 %tmp.4;
-        symbol [ n_cells %n_cells.1 202 13 20 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 203 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_stop" ]
+        symbol [ n_cells %n_cells.1 265 12 19 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 266 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_stop" ]
         %curs.2 = local;
-        symbol [ curs %curs.2 203 12 16 ];
+        symbol [ curs %curs.2 266 12 16 ];
         %tmp.5 = self;
-        symbol [ getCursorPosTap %tmp.6 203 19 34 ];
+        symbol [ getCursorPosTap %tmp.6 266 19 34 ];
         %tmp.6 = getv function %tmp.5 :getCursorPosTap;
         %tmp.7 = lgetv %x;
-        symbol [ x %tmp.7 203 35 36 ];
+        symbol [ x %tmp.7 266 35 36 ];
         %tmp.8 = lgetv %y;
-        symbol [ y %tmp.8 203 37 38 ];
+        symbol [ y %tmp.8 266 37 38 ];
         %tmp.9 = invoke %tmp.5 %tmp.6(%tmp.7, %tmp.8);
         lputv %curs.2 %tmp.9;
-        symbol [ curs %curs.2 203 12 16 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 205 8 ]
-_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_stmt:
-_home_max_git_mines_connectiq_source_MinesView_mc_205_11_205_84_begin:
-_home_max_git_mines_connectiq_source_MinesView_mc_205_12_205_43_begin:
+        symbol [ curs %curs.2 266 12 16 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 268 8 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_stmt:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_11_268_84_begin:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_12_268_43_begin:
         %tmp.10 = lgetv %curs.2;
-        symbol [ curs %tmp.10 205 12 16 ];
+        symbol [ curs %tmp.10 268 12 16 ];
         %tmp.11 = 0;
         %tmp.12 = agetv %tmp.10 %tmp.11;
         %tmp.13 = lgetv %n_cells.1;
-        symbol [ n_cells %tmp.13 205 22 29 ];
+        symbol [ n_cells %tmp.13 268 22 29 ];
         %tmp.14 = lt %tmp.12 %tmp.13;
-        bf %tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_33_205_43_true:
+        bf %tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_false;
+_home_max_git_mines_connectiq_source_MinesView_mc_268_33_268_43_true:
         %tmp.15 = lgetv %curs.2;
-        symbol [ curs %tmp.15 205 33 37 ];
+        symbol [ curs %tmp.15 268 33 37 ];
         %tmp.16 = 1;
         %tmp.17 = agetv %tmp.15 %tmp.16;
         %tmp.18 = lgetv %n_cells.1;
-        symbol [ n_cells %tmp.18 205 43 50 ];
+        symbol [ n_cells %tmp.18 268 43 50 ];
         %tmp.19 = lt %tmp.17 %tmp.18;
         push %tmp.19;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_33_205_43_end:
-        %tmp.20 = phi [%tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_205_12_205_43_begin] [%tmp.19 @_home_max_git_mines_connectiq_source_MinesView_mc_205_33_205_43_true] [%tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_205_33_205_43_end];
-        bf %tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_55_205_84_true:
-_home_max_git_mines_connectiq_source_MinesView_mc_205_56_205_83_begin:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_33_268_43_end:
+        %tmp.20 = phi [%tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_268_12_268_43_begin] [%tmp.19 @_home_max_git_mines_connectiq_source_MinesView_mc_268_33_268_43_true] [%tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_268_33_268_43_end];
+        bf %tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_false;
+_home_max_git_mines_connectiq_source_MinesView_mc_268_55_268_84_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_56_268_83_begin:
         %tmp.21 = lgetv %curs.2;
-        symbol [ curs %tmp.21 205 56 60 ];
+        symbol [ curs %tmp.21 268 56 60 ];
         %tmp.22 = 0;
         %tmp.23 = agetv %tmp.21 %tmp.22;
         %tmp.24 = 0;
         %tmp.25 = gte %tmp.23 %tmp.24;
-        bf %tmp.25 @_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_72_205_83_true:
+        bf %tmp.25 @_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_false;
+_home_max_git_mines_connectiq_source_MinesView_mc_268_72_268_83_true:
         %tmp.26 = lgetv %curs.2;
-        symbol [ curs %tmp.26 205 72 76 ];
+        symbol [ curs %tmp.26 268 72 76 ];
         %tmp.27 = 1;
         %tmp.28 = agetv %tmp.26 %tmp.27;
         %tmp.29 = 0;
         %tmp.30 = gte %tmp.28 %tmp.29;
         push %tmp.30;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_72_205_83_end:
-        %tmp.31 = phi [%tmp.25 @_home_max_git_mines_connectiq_source_MinesView_mc_205_56_205_83_begin] [%tmp.30 @_home_max_git_mines_connectiq_source_MinesView_mc_205_72_205_83_true] [%tmp.31 @_home_max_git_mines_connectiq_source_MinesView_mc_205_72_205_83_end];
+_home_max_git_mines_connectiq_source_MinesView_mc_268_72_268_83_end:
+        %tmp.31 = phi [%tmp.25 @_home_max_git_mines_connectiq_source_MinesView_mc_268_56_268_83_begin] [%tmp.30 @_home_max_git_mines_connectiq_source_MinesView_mc_268_72_268_83_true] [%tmp.31 @_home_max_git_mines_connectiq_source_MinesView_mc_268_72_268_83_end];
         push %tmp.31;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_55_205_84_end:
-        %tmp.32 = phi [%tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_205_11_205_84_begin] [%tmp.31 @_home_max_git_mines_connectiq_source_MinesView_mc_205_55_205_84_true] [%tmp.32 @_home_max_git_mines_connectiq_source_MinesView_mc_205_55_205_84_end];
-        bf %tmp.32 @_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_true:
-_home_max_git_mines_connectiq_source_MinesView_mc_206_8_210_8_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 207 12 ]
-        %tmp.33 = self;
-        symbol [ getApp %tmp.34 207 12 18 ];
-        %tmp.34 = getv function %tmp.33 :getApp;
-        %tmp.35 = invoke %tmp.33 %tmp.34();
-        symbol [ engine %tmp.36 207 21 27 ];
-        %tmp.36 = getv %tmp.35 :engine;
-        symbol [ setCursor %tmp.37 207 28 37 ];
-        %tmp.37 = getv function %tmp.36 :setCursor;
-        %tmp.38 = lgetv %curs.2;
-        symbol [ curs %tmp.38 207 38 42 ];
-        %tmp.39 = 0;
-        %tmp.40 = agetv %tmp.38 %tmp.39;
-        %tmp.41 = lgetv %curs.2;
-        symbol [ curs %tmp.41 207 48 52 ];
-        %tmp.42 = 1;
-        %tmp.43 = agetv %tmp.41 %tmp.42;
-        invoke %tmp.36 %tmp.37(%tmp.40, %tmp.43);
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 209 12 ]
-        symbol [ WatchUi %tmp.44 209 12 19 ];
-        %tmp.44 = getm $.Toybox.WatchUi;
-        symbol [ requestUpdate %tmp.45 209 20 33 ];
-        %tmp.45 = getv function %tmp.44 :requestUpdate;
-        invoke %tmp.44 %tmp.45();
-_home_max_git_mines_connectiq_source_MinesView_mc_206_8_210_8_stop:
-        goto @_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_205_8_210_8_if_end:
-_home_max_git_mines_connectiq_source_MinesView_mc_201_4_211_4_stop:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_55_268_84_end:
+        %tmp.32 = phi [%tmp.20 @_home_max_git_mines_connectiq_source_MinesView_mc_268_11_268_84_begin] [%tmp.31 @_home_max_git_mines_connectiq_source_MinesView_mc_268_55_268_84_true] [%tmp.32 @_home_max_git_mines_connectiq_source_MinesView_mc_268_55_268_84_end];
+        bf %tmp.32 @_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_false;
+_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_269_8_276_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 270 12 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_270_12_275_12_if_stmt:
+        symbol [ Application %tmp.34 270 15 26 ];
+        %tmp.34 = getv ? :Application;
+        symbol [ Properties %tmp.35 270 27 37 ];
+        %tmp.35 = getv %tmp.34 :Properties;
+        symbol [ getValue %tmp.36 270 38 46 ];
+        %tmp.36 = getv function %tmp.35 :getValue;
+        %tmp.37 = "UseTouchTap";
+        %tmp.38 = invoke %tmp.35 %tmp.36(%tmp.37);
+        %tmp.39 = true;
+        %tmp.40 = eq %tmp.38 %tmp.39;
+        bf %tmp.40 @_home_max_git_mines_connectiq_source_MinesView_mc_270_12_275_12_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_270_12_275_12_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_271_12_275_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 272 16 ]
+        %tmp.41 = self;
+        symbol [ getApp %tmp.42 272 16 22 ];
+        %tmp.42 = getv function %tmp.41 :getApp;
+        %tmp.43 = invoke %tmp.41 %tmp.42();
+        symbol [ engine %tmp.44 272 25 31 ];
+        %tmp.44 = getv %tmp.43 :engine;
+        symbol [ setCursor %tmp.45 272 32 41 ];
+        %tmp.45 = getv function %tmp.44 :setCursor;
+        %tmp.46 = lgetv %curs.2;
+        symbol [ curs %tmp.46 272 42 46 ];
+        %tmp.47 = 0;
+        %tmp.48 = agetv %tmp.46 %tmp.47;
+        %tmp.49 = lgetv %curs.2;
+        symbol [ curs %tmp.49 272 52 56 ];
+        %tmp.50 = 1;
+        %tmp.51 = agetv %tmp.49 %tmp.50;
+        invoke %tmp.44 %tmp.45(%tmp.48, %tmp.51);
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 274 16 ]
+        symbol [ WatchUi %tmp.52 274 16 23 ];
+        %tmp.52 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.53 274 24 37 ];
+        %tmp.53 = getv function %tmp.52 :requestUpdate;
+        invoke %tmp.52 %tmp.53();
+_home_max_git_mines_connectiq_source_MinesView_mc_271_12_275_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_270_12_275_12_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_270_12_275_12_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_269_8_276_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_false:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 278 13 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_278_13_297_8_if_stmt:
+        symbol [ Application %tmp.55 278 16 27 ];
+        %tmp.55 = getv ? :Application;
+        symbol [ Properties %tmp.56 278 28 38 ];
+        %tmp.56 = getv %tmp.55 :Properties;
+        symbol [ getValue %tmp.57 278 39 47 ];
+        %tmp.57 = getv function %tmp.56 :getValue;
+        %tmp.58 = "ShowSettingsButton";
+        %tmp.59 = invoke %tmp.56 %tmp.57(%tmp.58);
+        %tmp.60 = true;
+        %tmp.61 = eq %tmp.59 %tmp.60;
+        bf %tmp.61 @_home_max_git_mines_connectiq_source_MinesView_mc_278_13_297_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_278_13_297_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 280 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop" ]
+        %iconX.3 = local;
+        symbol [ iconX %iconX.3 280 16 21 ];
+        symbol [ screen_width %tmp.63 280 24 36 ];
+        %tmp.63 = getv ? :screen_width;
+        %tmp.64 = 2;
+        %tmp.65 = div %tmp.63 %tmp.64;
+        lputv %iconX.3 %tmp.65;
+        symbol [ iconX %iconX.3 280 16 21 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 281 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop" ]
+        %iconY.4 = local;
+        symbol [ iconY %iconY.4 281 16 21 ];
+        symbol [ screen_height %tmp.67 281 25 38 ];
+        %tmp.67 = getv ? :screen_height;
+        %tmp.68 = 2;
+        %tmp.69 = div %tmp.67 %tmp.68;
+        symbol [ cell_size %tmp.71 281 44 53 ];
+        %tmp.71 = getv ? :cell_size;
+        %tmp.72 = self;
+        symbol [ getApp %tmp.73 281 55 61 ];
+        %tmp.73 = getv function %tmp.72 :getApp;
+        %tmp.74 = invoke %tmp.72 %tmp.73();
+        symbol [ n_cells %tmp.75 281 64 71 ];
+        %tmp.75 = getv %tmp.74 :n_cells;
+        %tmp.76 = mul %tmp.71 %tmp.75;
+        %tmp.77 = 2;
+        %tmp.78 = div %tmp.76 %tmp.77;
+        %tmp.79 = sub %tmp.69 %tmp.78;
+        %tmp.80 = 2;
+        %tmp.81 = div %tmp.79 %tmp.80;
+        lputv %iconY.4 %tmp.81;
+        symbol [ iconY %iconY.4 281 16 21 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 283 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop" ]
+        %dx.5 = local;
+        symbol [ dx %dx.5 283 16 18 ];
+        %tmp.82 = lgetv %x;
+        symbol [ x %tmp.82 283 21 22 ];
+        %tmp.83 = lgetv %iconX.3;
+        symbol [ iconX %tmp.83 283 25 30 ];
+        %tmp.84 = sub %tmp.82 %tmp.83;
+        lputv %dx.5 %tmp.84;
+        symbol [ dx %dx.5 283 16 18 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 284 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop" ]
+        %dy.6 = local;
+        symbol [ dy %dy.6 284 16 18 ];
+        %tmp.85 = lgetv %y;
+        symbol [ y %tmp.85 284 21 22 ];
+        %tmp.86 = lgetv %iconY.4;
+        symbol [ iconY %tmp.86 284 25 30 ];
+        %tmp.87 = sub %tmp.85 %tmp.86;
+        lputv %dy.6 %tmp.87;
+        symbol [ dy %dy.6 284 16 18 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 285 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop" ]
+        %distanceSquared.7 = local;
+        symbol [ distanceSquared %distanceSquared.7 285 16 31 ];
+        %tmp.88 = lgetv %dx.5;
+        symbol [ dx %tmp.88 285 34 36 ];
+        %tmp.89 = lgetv %dx.5;
+        symbol [ dx %tmp.89 285 39 41 ];
+        %tmp.90 = mul %tmp.88 %tmp.89;
+        %tmp.91 = lgetv %dy.6;
+        symbol [ dy %tmp.91 285 44 46 ];
+        %tmp.92 = lgetv %dy.6;
+        symbol [ dy %tmp.92 285 49 51 ];
+        %tmp.93 = mul %tmp.91 %tmp.92;
+        %tmp.94 = add %tmp.90 %tmp.93;
+        lputv %distanceSquared.7 %tmp.94;
+        symbol [ distanceSquared %distanceSquared.7 285 16 31 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 288 12 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_288_12_295_12_if_stmt:
+        %tmp.95 = lgetv %distanceSquared.7;
+        symbol [ distanceSquared %tmp.95 288 16 31 ];
+        %tmp.96 = 14;
+        %tmp.97 = 14;
+        %tmp.98 = mul %tmp.96 %tmp.97;
+        %tmp.99 = lte %tmp.95 %tmp.98;
+        bf %tmp.99 @_home_max_git_mines_connectiq_source_MinesView_mc_288_12_295_12_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_288_12_295_12_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_289_12_295_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 291 16 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_291_16_294_16_if_stmt:
+        %tmp.100 = self;
+        symbol [ getApp %tmp.101 291 19 25 ];
+        %tmp.101 = getv function %tmp.100 :getApp;
+        %tmp.102 = invoke %tmp.100 %tmp.101();
+        symbol [ delegate %tmp.103 291 28 36 ];
+        %tmp.103 = getv %tmp.102 :delegate;
+        %tmp.104 = null;
+        %tmp.105 = ne %tmp.103 %tmp.104;
+        bf %tmp.105 @_home_max_git_mines_connectiq_source_MinesView_mc_291_16_294_16_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_291_16_294_16_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_292_16_294_16_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 293 20 ]
+        %tmp.106 = self;
+        symbol [ getApp %tmp.107 293 20 26 ];
+        %tmp.107 = getv function %tmp.106 :getApp;
+        %tmp.108 = invoke %tmp.106 %tmp.107();
+        symbol [ delegate %tmp.109 293 29 37 ];
+        %tmp.109 = getv %tmp.108 :delegate;
+        symbol [ onMenu %tmp.110 293 38 44 ];
+        %tmp.110 = getv function %tmp.109 :onMenu;
+        invoke %tmp.109 %tmp.110();
+_home_max_git_mines_connectiq_source_MinesView_mc_292_16_294_16_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_291_16_294_16_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_291_16_294_16_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_289_12_295_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_288_12_295_12_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_288_12_295_12_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_279_8_297_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_278_13_297_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_278_13_297_8_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_268_8_297_8_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_264_4_298_4_stop:
     }
-    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 213; @symbol_functiondef = [getCursorPosTap,213,21,36]; @symbol_param<0> = [x,213,37,38]; @symbol_param<1> = [y,213,40,41]; ]
+    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 300; @symbol_functiondef = [getCursorPosTap,300,21,36]; @symbol_param<0> = [x,300,37,38]; @symbol_param<1> = [y,300,40,41]; ]
     private
     function getCursorPosTap(x, y) {
-_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 216 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_stop" ]
+_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 303 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_stop" ]
         %x_rel.1 = local;
-        symbol [ x_rel %x_rel.1 216 12 17 ];
+        symbol [ x_rel %x_rel.1 303 12 17 ];
         %tmp.1 = lgetv %x;
-        symbol [ x %tmp.1 216 20 21 ];
-        symbol [ position_x %tmp.3 216 24 34 ];
+        symbol [ x %tmp.1 303 20 21 ];
+        symbol [ position_x %tmp.3 303 24 34 ];
         %tmp.3 = getv ? :position_x;
         %tmp.4 = sub %tmp.1 %tmp.3;
         lputv %x_rel.1 %tmp.4;
-        symbol [ x_rel %x_rel.1 216 12 17 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 217 8 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_stop" ]
+        symbol [ x_rel %x_rel.1 303 12 17 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 304 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_start" "_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_stop" ]
         %y_rel.2 = local;
-        symbol [ y_rel %y_rel.2 217 12 17 ];
+        symbol [ y_rel %y_rel.2 304 12 17 ];
         %tmp.5 = lgetv %y;
-        symbol [ y %tmp.5 217 20 21 ];
-        symbol [ position_y %tmp.7 217 24 34 ];
+        symbol [ y %tmp.5 304 20 21 ];
+        symbol [ position_y %tmp.7 304 24 34 ];
         %tmp.7 = getv ? :position_y;
         %tmp.8 = sub %tmp.5 %tmp.7;
         lputv %y_rel.2 %tmp.8;
-        symbol [ y_rel %y_rel.2 217 12 17 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 219 8 ]
-_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_stmt:
-_home_max_git_mines_connectiq_source_MinesView_mc_219_11_219_32_begin:
+        symbol [ y_rel %y_rel.2 304 12 17 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 306 8 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_stmt:
+_home_max_git_mines_connectiq_source_MinesView_mc_306_11_306_32_begin:
         %tmp.9 = lgetv %x_rel.1;
-        symbol [ x_rel %tmp.9 219 11 16 ];
+        symbol [ x_rel %tmp.9 306 11 16 ];
         %tmp.10 = 0;
         %tmp.11 = lt %tmp.9 %tmp.10;
-        bt %tmp.11 @_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_true;
-_home_max_git_mines_connectiq_source_MinesView_mc_219_24_219_32_false:
+        bt %tmp.11 @_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_true;
+_home_max_git_mines_connectiq_source_MinesView_mc_306_24_306_32_false:
         %tmp.12 = lgetv %y_rel.2;
-        symbol [ y_rel %tmp.12 219 24 29 ];
+        symbol [ y_rel %tmp.12 306 24 29 ];
         %tmp.13 = 0;
         %tmp.14 = lt %tmp.12 %tmp.13;
         push %tmp.14;
-_home_max_git_mines_connectiq_source_MinesView_mc_219_24_219_32_end:
-        %tmp.15 = phi [%tmp.11 @_home_max_git_mines_connectiq_source_MinesView_mc_219_11_219_32_begin] [%tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_219_24_219_32_false] [%tmp.15 @_home_max_git_mines_connectiq_source_MinesView_mc_219_24_219_32_end];
-        bf %tmp.15 @_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_else_false;
-_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_true:
-_home_max_git_mines_connectiq_source_MinesView_mc_220_8_222_8_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 221 12 ]
+_home_max_git_mines_connectiq_source_MinesView_mc_306_24_306_32_end:
+        %tmp.15 = phi [%tmp.11 @_home_max_git_mines_connectiq_source_MinesView_mc_306_11_306_32_begin] [%tmp.14 @_home_max_git_mines_connectiq_source_MinesView_mc_306_24_306_32_false] [%tmp.15 @_home_max_git_mines_connectiq_source_MinesView_mc_306_24_306_32_end];
+        bf %tmp.15 @_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_else_false;
+_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_true:
+_home_max_git_mines_connectiq_source_MinesView_mc_307_8_309_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 308 12 ]
         %tmp.16 = newa 2;
         %tmp.17 = -1;
         %tmp.18 = dup %tmp.16;
@@ -1300,114 +1934,114 @@ _home_max_git_mines_connectiq_source_MinesView_mc_220_8_222_8_start:
         %tmp.21 = dup %tmp.19;
         %tmp.22 = aputv %tmp.21 1 %tmp.20;
         ret %tmp.22;
-_home_max_git_mines_connectiq_source_MinesView_mc_220_8_222_8_stop:
-        goto @_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_end;
-_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_else_false:
-_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_start:
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 226 12 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_stop" ]
+_home_max_git_mines_connectiq_source_MinesView_mc_307_8_309_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_end;
+_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_else_false:
+_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 313 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_stop" ]
         %curs_x.3 = local;
-        symbol [ curs_x %curs_x.3 226 16 22 ];
+        symbol [ curs_x %curs_x.3 313 16 22 ];
         %tmp.23 = lgetv %x_rel.1;
-        symbol [ x_rel %tmp.23 226 26 31 ];
-        symbol [ cell_size %tmp.25 226 34 43 ];
+        symbol [ x_rel %tmp.23 313 26 31 ];
+        symbol [ cell_size %tmp.25 313 34 43 ];
         %tmp.25 = getv ? :cell_size;
         %tmp.26 = div %tmp.23 %tmp.25;
-        symbol [ toNumber %tmp.27 226 45 53 ];
+        symbol [ toNumber %tmp.27 313 45 53 ];
         %tmp.27 = getv function %tmp.26 :toNumber;
         %tmp.28 = invoke %tmp.26 %tmp.27();
         lputv %curs_x.3 %tmp.28;
-        symbol [ curs_x %curs_x.3 226 16 22 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 227 12 ]
-        [ "_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_stop" ]
+        symbol [ curs_x %curs_x.3 313 16 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 314 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_start" "_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_stop" ]
         %curs_y.4 = local;
-        symbol [ curs_y %curs_y.4 227 16 22 ];
+        symbol [ curs_y %curs_y.4 314 16 22 ];
         %tmp.29 = lgetv %y_rel.2;
-        symbol [ y_rel %tmp.29 227 26 31 ];
-        symbol [ cell_size %tmp.31 227 34 43 ];
+        symbol [ y_rel %tmp.29 314 26 31 ];
+        symbol [ cell_size %tmp.31 314 34 43 ];
         %tmp.31 = getv ? :cell_size;
         %tmp.32 = div %tmp.29 %tmp.31;
-        symbol [ toNumber %tmp.33 227 45 53 ];
+        symbol [ toNumber %tmp.33 314 45 53 ];
         %tmp.33 = getv function %tmp.32 :toNumber;
         %tmp.34 = invoke %tmp.32 %tmp.33();
         lputv %curs_y.4 %tmp.34;
-        symbol [ curs_y %curs_y.4 227 16 22 ];
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 229 12 ]
+        symbol [ curs_y %curs_y.4 314 16 22 ];
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 316 12 ]
         %tmp.35 = newa 2;
         %tmp.36 = lgetv %curs_x.3;
-        symbol [ curs_x %tmp.36 229 20 26 ];
+        symbol [ curs_x %tmp.36 316 20 26 ];
         %tmp.37 = dup %tmp.35;
         %tmp.38 = aputv %tmp.37 0 %tmp.36;
         %tmp.39 = lgetv %curs_y.4;
-        symbol [ curs_y %tmp.39 229 28 34 ];
+        symbol [ curs_y %tmp.39 316 28 34 ];
         %tmp.40 = dup %tmp.38;
         %tmp.41 = aputv %tmp.40 1 %tmp.39;
         ret %tmp.41;
-_home_max_git_mines_connectiq_source_MinesView_mc_225_8_230_8_stop:
-_home_max_git_mines_connectiq_source_MinesView_mc_219_8_230_8_if_end:
-_home_max_git_mines_connectiq_source_MinesView_mc_214_4_231_4_stop:
+_home_max_git_mines_connectiq_source_MinesView_mc_312_8_317_8_stop:
+_home_max_git_mines_connectiq_source_MinesView_mc_306_8_317_8_if_end:
+_home_max_git_mines_connectiq_source_MinesView_mc_301_4_318_4_stop:
     }
-    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 236; @symbol_functiondef = [onHide,236,13,19]; ]
+    [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 323; @symbol_functiondef = [onHide,323,13,19]; ]
     function onHide() as Void {
     }
 }
-[ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 243; @position = 4; @symbol_vardef = [field_colors,243,4,16]; ]
+[ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 330; @position = 4; @symbol_vardef = [field_colors,330,4,16]; ]
 var field_colors;
 [ @file = "/home/max/git/mines-connectiq/source/MinesView.mc"; @line = 1; ]
 <init> {
-[ "/home/max/git/mines-connectiq/source/MinesView.mc" 243 4 ]
+[ "/home/max/git/mines-connectiq/source/MinesView.mc" 330 4 ]
     %tmp.1 = newa 9;
-    symbol [ Graphics %tmp.2 243 20 28 ];
+    symbol [ Graphics %tmp.2 330 20 28 ];
     %tmp.2 = getm $.Toybox.Graphics;
-    symbol [ COLOR_WHITE %tmp.3 243 29 40 ];
+    symbol [ COLOR_WHITE %tmp.3 330 29 40 ];
     %tmp.3 = getv %tmp.2 :COLOR_WHITE;
     %tmp.4 = dup %tmp.1;
     %tmp.5 = aputv %tmp.4 0 %tmp.3;
-    symbol [ Graphics %tmp.6 243 42 50 ];
+    symbol [ Graphics %tmp.6 330 42 50 ];
     %tmp.6 = getm $.Toybox.Graphics;
-    symbol [ COLOR_BLUE %tmp.7 243 51 61 ];
+    symbol [ COLOR_BLUE %tmp.7 330 51 61 ];
     %tmp.7 = getv %tmp.6 :COLOR_BLUE;
     %tmp.8 = dup %tmp.5;
     %tmp.9 = aputv %tmp.8 1 %tmp.7;
-    symbol [ Graphics %tmp.10 243 63 71 ];
+    symbol [ Graphics %tmp.10 330 63 71 ];
     %tmp.10 = getm $.Toybox.Graphics;
-    symbol [ COLOR_GREEN %tmp.11 243 72 83 ];
+    symbol [ COLOR_GREEN %tmp.11 330 72 83 ];
     %tmp.11 = getv %tmp.10 :COLOR_GREEN;
     %tmp.12 = dup %tmp.9;
     %tmp.13 = aputv %tmp.12 2 %tmp.11;
-    symbol [ Graphics %tmp.14 243 85 93 ];
+    symbol [ Graphics %tmp.14 330 85 93 ];
     %tmp.14 = getm $.Toybox.Graphics;
-    symbol [ COLOR_ORANGE %tmp.15 243 94 106 ];
+    symbol [ COLOR_ORANGE %tmp.15 330 94 106 ];
     %tmp.15 = getv %tmp.14 :COLOR_ORANGE;
     %tmp.16 = dup %tmp.13;
     %tmp.17 = aputv %tmp.16 3 %tmp.15;
-    symbol [ Graphics %tmp.18 243 108 116 ];
+    symbol [ Graphics %tmp.18 330 108 116 ];
     %tmp.18 = getm $.Toybox.Graphics;
-    symbol [ COLOR_DK_BLUE %tmp.19 243 117 130 ];
+    symbol [ COLOR_DK_BLUE %tmp.19 330 117 130 ];
     %tmp.19 = getv %tmp.18 :COLOR_DK_BLUE;
     %tmp.20 = dup %tmp.17;
     %tmp.21 = aputv %tmp.20 4 %tmp.19;
-    symbol [ Graphics %tmp.22 243 132 140 ];
+    symbol [ Graphics %tmp.22 330 132 140 ];
     %tmp.22 = getm $.Toybox.Graphics;
-    symbol [ COLOR_DK_RED %tmp.23 243 141 153 ];
+    symbol [ COLOR_DK_RED %tmp.23 330 141 153 ];
     %tmp.23 = getv %tmp.22 :COLOR_DK_RED;
     %tmp.24 = dup %tmp.21;
     %tmp.25 = aputv %tmp.24 5 %tmp.23;
-    symbol [ Graphics %tmp.26 243 155 163 ];
+    symbol [ Graphics %tmp.26 330 155 163 ];
     %tmp.26 = getm $.Toybox.Graphics;
-    symbol [ COLOR_DK_GREEN %tmp.27 243 164 178 ];
+    symbol [ COLOR_DK_GREEN %tmp.27 330 164 178 ];
     %tmp.27 = getv %tmp.26 :COLOR_DK_GREEN;
     %tmp.28 = dup %tmp.25;
     %tmp.29 = aputv %tmp.28 6 %tmp.27;
-    symbol [ Graphics %tmp.30 243 180 188 ];
+    symbol [ Graphics %tmp.30 330 180 188 ];
     %tmp.30 = getm $.Toybox.Graphics;
-    symbol [ COLOR_BLACK %tmp.31 243 189 200 ];
+    symbol [ COLOR_BLACK %tmp.31 330 189 200 ];
     %tmp.31 = getv %tmp.30 :COLOR_BLACK;
     %tmp.32 = dup %tmp.29;
     %tmp.33 = aputv %tmp.32 7 %tmp.31;
-    symbol [ Graphics %tmp.34 243 202 210 ];
+    symbol [ Graphics %tmp.34 330 202 210 ];
     %tmp.34 = getm $.Toybox.Graphics;
-    symbol [ COLOR_LT_GRAY %tmp.35 243 211 224 ];
+    symbol [ COLOR_LT_GRAY %tmp.35 330 211 224 ];
     %tmp.35 = getv %tmp.34 :COLOR_LT_GRAY;
     %tmp.36 = dup %tmp.33;
     %tmp.37 = aputv %tmp.36 8 %tmp.35;

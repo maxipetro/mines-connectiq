@@ -22,13 +22,18 @@ class MinesDelegate extends WatchUi.BehaviorDelegate
         
         val = Application.Properties.getValue("SizeField") as Number;
         menu.addItem(new WatchUi.MenuItem("Board Size", val.toString()+"x"+val.toString(), "SizeField", null));
-        
 
         val = Application.Properties.getValue("UseTouchTap") ? true : false;
         menu.addItem(new WatchUi.ToggleMenuItem("Tap to Select", null, "UseTouchTap", val, null));
 
         val = Application.Properties.getValue("UseTouchHold") ? true : false;
         menu.addItem(new WatchUi.ToggleMenuItem("Long Press Flag", null, "UseTouchHold", val, null));
+
+        val = Application.Properties.getValue("ShowTimer") ? true : false;
+        menu.addItem(new WatchUi.ToggleMenuItem("Show Timer", null, "ShowTimer", val, null));
+
+        val = Application.Properties.getValue("ShowSettingsButton") ? true : false;
+        menu.addItem(new WatchUi.ToggleMenuItem("Show Settings Button", null, "ShowSettingsButton", val, null));
 
         if(Application.Properties.getValue("SaveRecords") != null)
         {
@@ -184,19 +189,15 @@ class MinesDelegate extends WatchUi.BehaviorDelegate
 
     function onTap(clickEvent)
     {
-        if(Application.Properties.getValue("UseTouchTap") as Boolean == true)
-        {
-            var x = clickEvent.getCoordinates()[0];
-            var y = clickEvent.getCoordinates()[1];
 
-            //System.println("tap" + clickEvent.getCoordinates());
+        var x = clickEvent.getCoordinates()[0];
+        var y = clickEvent.getCoordinates()[1];
 
-            getApp().view.handleTap(x, y);
+        //System.println("tap" + clickEvent.getCoordinates());
 
-            return true;
-        }
+        getApp().view.handleTap(x, y);
 
-        return false;
+        return true;
     }
 
     function onHold(clickEvent)

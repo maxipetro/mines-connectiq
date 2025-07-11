@@ -176,8 +176,71 @@ class MinesView extends WatchUi.View
 
 
         //draw the timer
-        dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
-        dc.drawText(center_x, position_y + cell_size*n_cells, Graphics.FONT_TINY, getApp().engine.getSecondsElapsed(), Graphics.TEXT_JUSTIFY_CENTER);
+        if(Application.Properties.getValue("ShowTimer") == true)
+        {
+            dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
+            dc.drawText(center_x, position_y + cell_size*n_cells, Graphics.FONT_TINY, getApp().engine.getSecondsElapsed(), Graphics.TEXT_JUSTIFY_CENTER);
+        }
+
+        //draw the settings icon
+        if(Application.Properties.getValue("ShowSettingsButton") == true)
+        {
+            dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
+
+            //We draw a gear symbol
+            
+            // Gear dimensions
+            var outerRadius = 10;
+            var innerRadius = 4;
+            var toothWidth = 3;
+            var toothLength = 5;
+            var numTeeth = 8;
+
+            var iconX = center_x;
+            // var iconY =  outerRadius + innerRadius + 2;
+            var iconY = (center_y - (cell_size*n_cells)/2)/2;
+
+            // Set drawing color
+            dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
+
+            // Draw outer circle
+            dc.drawCircle(iconX, iconY, outerRadius);
+
+            // Draw inner circle (hole)
+            dc.drawCircle(iconX, iconY, innerRadius);
+
+            // Draw rectangular teeth around the gear
+            for (var i = 0; i < numTeeth; i++) 
+            {
+                var angle = (2 * Math.PI / numTeeth) * i;
+
+                // Calculate center of tooth
+                var midX = iconX + (outerRadius + toothLength / 2) * Math.cos(angle);
+                var midY = iconY + (outerRadius + toothLength / 2) * Math.sin(angle);
+
+                // Calculate orientation for rotated rectangle
+                var dx = Math.cos(angle) * (toothLength / 2);
+                var dy = Math.sin(angle) * (toothLength / 2);
+                var px = Math.sin(angle) * (toothWidth / 2);
+                var py = -Math.cos(angle) * (toothWidth / 2);
+
+                // Rectangle corners
+                var x1 = midX - dx - px;
+                var y1 = midY - dy - py;
+                var x2 = midX - dx + px;
+                var y2 = midY - dy + py;
+                var x3 = midX + dx + px;
+                var y3 = midY + dy + py;
+                var x4 = midX + dx - px;
+                var y4 = midY + dy - py;
+
+                // Draw each tooth as a polygon (rectangle)
+                dc.drawLine(x1, y1, x2, y2);
+                dc.drawLine(x2, y2, x3, y3);
+                dc.drawLine(x3, y3, x4, y4);
+                dc.drawLine(x4, y4, x1, y1);
+            }
+        }
 
 
         if(getApp().engine.getStatus() == STATUS_LOST)
@@ -198,15 +261,39 @@ class MinesView extends WatchUi.View
     }
 
     public function handleTap(x, y)
-    {
-         var n_cells = getApp().n_cells;
+    {   
+        var n_cells = getApp().n_cells;
         var curs = getCursorPosTap(x,y);
 
         if((curs[0] < n_cells && curs[1] < n_cells) && (curs[0] >= 0 && curs[1] >= 0))
         {
-            getApp().engine.setCursor(curs[0] , curs[1]);
+            if(Application.Properties.getValue("UseTouchTap") == true)
+            {
+                getApp().engine.setCursor(curs[0] , curs[1]);
 
-            WatchUi.requestUpdate();
+                WatchUi.requestUpdate();
+            }
+        }
+
+        else if(Application.Properties.getValue("ShowSettingsButton") == true)
+        {
+            var iconX = screen_width/2;
+            var iconY = (screen_height/2 - (cell_size*(getApp().n_cells))/2)/2;
+
+            var dx = x - iconX;
+            var dy = y - iconY;
+            var distanceSquared = dx * dx + dy * dy;
+
+            //14 is the size of the gear symbol
+            if (distanceSquared <= 14 * 14) 
+            {
+                // Settings icon is tapped
+                if(getApp().delegate != null)
+                {
+                    getApp().delegate.onMenu();
+                }
+            }
+
         }
     }
 
