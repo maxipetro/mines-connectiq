@@ -1,0 +1,951 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/home/max/git/mines-connectiq/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="5" lineNum="330" parent="globals" pc="268435457" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="7" lineNum="5" parent="globals/MinesApp" pc="268435470" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/builds/gen/006-B3843-00/source/Rez.mcgen" id="8" lineNum="7" parent="globals/Rez" pc="268435482" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="9" lineNum="6" parent="globals/MinesView" pc="268435502" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="10" lineNum="80" parent="globals" pc="268435514" symbol="getApp"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="10" lineNum="82" parent="globals" pc="268435524" symbol="getApp"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="11" lineNum="28" parent="globals/MinesMenu" pc="268435535" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="12" lineNum="6" parent="globals/MinesDelegate" pc="268435547" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="13" lineNum="39" parent="globals/MinesMenuDelegate" pc="268435559" symbol="&lt;init&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="47" parent="globals/MinesApp" pc="268435571" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="49" parent="globals/MinesApp" pc="268435574" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="50" parent="globals/MinesApp" pc="268435593" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="51" parent="globals/MinesApp" pc="268435612" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="52" parent="globals/MinesApp" pc="268435631" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="53" parent="globals/MinesApp" pc="268435650" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="14" lineNum="56" parent="globals/MinesApp" pc="268435669" symbol="loadGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="16" lineNum="71" parent="globals/MinesApp" pc="268435694" symbol="getInitialView"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="16" lineNum="73" parent="globals/MinesApp" pc="268435696" symbol="getInitialView"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="16" lineNum="74" parent="globals/MinesApp" pc="268435725" symbol="getInitialView"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="16" lineNum="75" parent="globals/MinesApp" pc="268435754" symbol="getInitialView"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="17" parent="globals/MinesApp" pc="268435775" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="19" parent="globals/MinesApp" pc="268435777" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="21" parent="globals/MinesApp" pc="268435789" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="22" parent="globals/MinesApp" pc="268435813" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="25" parent="globals/MinesApp" pc="268435837" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="27" parent="globals/MinesApp" pc="268435876" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="17" lineNum="29" parent="globals/MinesApp" pc="268435961" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="18" lineNum="65" parent="globals/MinesApp" pc="268435969" symbol="onStop"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="18" lineNum="67" parent="globals/MinesApp" pc="268435971" symbol="onStop"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="35" parent="globals/MinesApp" pc="268435979" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="37" parent="globals/MinesApp" pc="268435982" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="39" parent="globals/MinesApp" pc="268435995" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="40" parent="globals/MinesApp" pc="268436020" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="41" parent="globals/MinesApp" pc="268436045" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="42" parent="globals/MinesApp" pc="268436070" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesApp.mc" id="19" lineNum="43" parent="globals/MinesApp" pc="268436099" symbol="saveGame"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="20" lineNum="401" parent="globals/Field" pc="268436129" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="20" lineNum="403" parent="globals/Field" pc="268436131" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="20" lineNum="404" parent="globals/Field" pc="268436140" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="20" lineNum="405" parent="globals/Field" pc="268436149" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="21" lineNum="423" parent="globals/Field" pc="268436159" symbol="setCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="21" lineNum="425" parent="globals/Field" pc="268436161" symbol="setCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="327" parent="globals/Field" pc="268436171" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="329" parent="globals/Field" pc="268436174" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="331" parent="globals/Field" pc="268436189" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="333" parent="globals/Field" pc="268436243" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="335" parent="globals/Field" pc="268436268" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="337" parent="globals/Field" pc="268436285" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="339" parent="globals/Field" pc="268436297" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="341" parent="globals/Field" pc="268436309" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="343" parent="globals/Field" pc="268436330" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="346" parent="globals/Field" pc="268436386" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="22" lineNum="393" parent="globals/Field" pc="268436427" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="23" lineNum="285" parent="globals/Field" pc="268436439" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="23" lineNum="287" parent="globals/Field" pc="268436442" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="23" lineNum="289" parent="globals/Field" pc="268436462" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="23" lineNum="291" parent="globals/Field" pc="268436504" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="23" lineNum="295" parent="globals/Field" pc="268436516" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="310" parent="globals/Field" pc="268436518" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="312" parent="globals/Field" pc="268436520" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="314" parent="globals/Field" pc="268436535" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="316" parent="globals/Field" pc="268436553" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="318" parent="globals/Field" pc="268436569" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="24" lineNum="320" parent="globals/Field" pc="268436587" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="25" lineNum="408" parent="globals/Field" pc="268436603" symbol="getCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="25" lineNum="410" parent="globals/Field" pc="268436605" symbol="getCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="26" lineNum="396" parent="globals/Field" pc="268436623" symbol="uncover"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="26" lineNum="398" parent="globals/Field" pc="268436625" symbol="uncover"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="27" lineNum="434" parent="globals/Field" pc="268436638" symbol="setDiscoveredCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="27" lineNum="436" parent="globals/Field" pc="268436640" symbol="setDiscoveredCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="28" lineNum="413" parent="globals/Field" pc="268436660" symbol="setCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="28" lineNum="415" parent="globals/Field" pc="268436662" symbol="setCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="29" lineNum="298" parent="globals/Field" pc="268436682" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="29" lineNum="300" parent="globals/Field" pc="268436684" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="29" lineNum="302" parent="globals/Field" pc="268436720" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="29" lineNum="307" parent="globals/Field" pc="268436722" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="30" lineNum="444" parent="globals/Field" pc="268436724" symbol="setDiscoveredCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="30" lineNum="446" parent="globals/Field" pc="268436726" symbol="setDiscoveredCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="31" lineNum="428" parent="globals/Field" pc="268436736" symbol="getDiscoveredCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="31" lineNum="430" parent="globals/Field" pc="268436738" symbol="getDiscoveredCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="32" lineNum="439" parent="globals/Field" pc="268436756" symbol="getDiscoveredCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="32" lineNum="441" parent="globals/Field" pc="268436758" symbol="getDiscoveredCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="33" lineNum="449" parent="globals/Field" pc="268436764" symbol="getSize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="33" lineNum="451" parent="globals/Field" pc="268436766" symbol="getSize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="34" lineNum="454" parent="globals/Field" pc="268436772" symbol="getNMines"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="34" lineNum="456" parent="globals/Field" pc="268436774" symbol="getNMines"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="232" parent="globals/Field" pc="268436780" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="234" parent="globals/Field" pc="268436783" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="235" parent="globals/Field" pc="268436792" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="237" parent="globals/Field" pc="268436801" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="239" parent="globals/Field" pc="268436820" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="241" parent="globals/Field" pc="268436839" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="243" parent="globals/Field" pc="268436859" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="245" parent="globals/Field" pc="268436868" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="248" parent="globals/Field" pc="268436888" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="250" parent="globals/Field" pc="268436899" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="253" parent="globals/Field" pc="268436929" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="255" parent="globals/Field" pc="268436966" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="258" parent="globals/Field" pc="268436976" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="261" parent="globals/Field" pc="268436996" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="263" parent="globals/Field" pc="268437010" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="265" parent="globals/Field" pc="268437024" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="267" parent="globals/Field" pc="268437042" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="269" parent="globals/Field" pc="268437054" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="271" parent="globals/Field" pc="268437066" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="273" parent="globals/Field" pc="268437087" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="35" lineNum="275" parent="globals/Field" pc="268437125" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="36" lineNum="418" parent="globals/Field" pc="268437206" symbol="getCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="36" lineNum="420" parent="globals/Field" pc="268437208" symbol="getCells"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="300" parent="globals/MinesView" pc="268437214" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="303" parent="globals/MinesView" pc="268437217" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="304" parent="globals/MinesView" pc="268437227" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="306" parent="globals/MinesView" pc="268437237" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="308" parent="globals/MinesView" pc="268437251" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="313" parent="globals/MinesView" pc="268437257" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="314" parent="globals/MinesView" pc="268437273" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="37" lineNum="316" parent="globals/MinesView" pc="268437289" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="39" lineNum="22" parent="globals/MinesView" pc="268437304" symbol="onLayout"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="39" lineNum="24" parent="globals/MinesView" pc="268437306" symbol="onLayout"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="263" parent="globals/MinesView" pc="268437340" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="265" parent="globals/MinesView" pc="268437343" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="266" parent="globals/MinesView" pc="268437356" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="268" parent="globals/MinesView" pc="268437370" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="270" parent="globals/MinesView" pc="268437410" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="272" parent="globals/MinesView" pc="268437432" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="274" parent="globals/MinesView" pc="268437461" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="278" parent="globals/MinesView" pc="268437473" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="280" parent="globals/MinesView" pc="268437495" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="281" parent="globals/MinesView" pc="268437505" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="283" parent="globals/MinesView" pc="268437539" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="284" parent="globals/MinesView" pc="268437546" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="285" parent="globals/MinesView" pc="268437553" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="288" parent="globals/MinesView" pc="268437566" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="291" parent="globals/MinesView" pc="268437575" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="40" lineNum="293" parent="globals/MinesView" pc="268437590" symbol="handleTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="41" lineNum="16" parent="globals/MinesView" pc="268437609" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="41" lineNum="18" parent="globals/MinesView" pc="268437611" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="35" parent="globals/MinesView" pc="268437624" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="38" parent="globals/MinesView" pc="268437627" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="39" parent="globals/MinesView" pc="268437643" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="41" parent="globals/MinesView" pc="268437651" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="43" parent="globals/MinesView" pc="268437669" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="45" parent="globals/MinesView" pc="268437682" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="46" parent="globals/MinesView" pc="268437696" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="48" parent="globals/MinesView" pc="268437710" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="51" parent="globals/MinesView" pc="268437723" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="52" parent="globals/MinesView" pc="268437733" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="54" parent="globals/MinesView" pc="268437743" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="55" parent="globals/MinesView" pc="268437768" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="59" parent="globals/MinesView" pc="268437793" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="64" parent="globals/MinesView" pc="268437811" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="65" parent="globals/MinesView" pc="268437832" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="68" parent="globals/MinesView" pc="268437853" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="70" parent="globals/MinesView" pc="268437872" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="72" parent="globals/MinesView" pc="268437897" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="75" parent="globals/MinesView" pc="268437909" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="77" parent="globals/MinesView" pc="268437920" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="79" parent="globals/MinesView" pc="268437931" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="82" parent="globals/MinesView" pc="268437956" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="85" parent="globals/MinesView" pc="268438002" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="88" parent="globals/MinesView" pc="268438005" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="90" parent="globals/MinesView" pc="268438020" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="95" parent="globals/MinesView" pc="268438061" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="97" parent="globals/MinesView" pc="268438069" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="108" parent="globals/MinesView" pc="268438075" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="116" parent="globals/MinesView" pc="268438108" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="118" parent="globals/MinesView" pc="268438124" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="119" parent="globals/MinesView" pc="268438140" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="122" parent="globals/MinesView" pc="268438191" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="124" parent="globals/MinesView" pc="268438199" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="125" parent="globals/MinesView" pc="268438215" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="128" parent="globals/MinesView" pc="268438263" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="129" parent="globals/MinesView" pc="268438280" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="133" parent="globals/MinesView" pc="268438339" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="138" parent="globals/MinesView" pc="268438346" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="139" parent="globals/MinesView" pc="268438361" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="143" parent="globals/MinesView" pc="268438412" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="145" parent="globals/MinesView" pc="268438420" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="146" parent="globals/MinesView" pc="268438435" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="149" parent="globals/MinesView" pc="268438483" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="150" parent="globals/MinesView" pc="268438500" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="155" parent="globals/MinesView" pc="268438559" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="156" parent="globals/MinesView" pc="268438574" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="158" parent="globals/MinesView" pc="268438622" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="159" parent="globals/MinesView" pc="268438647" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="162" parent="globals/MinesView" pc="268438657" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="163" parent="globals/MinesView" pc="268438671" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="167" parent="globals/MinesView" pc="268438745" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="168" parent="globals/MinesView" pc="268438761" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="174" parent="globals/MinesView" pc="268438829" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="175" parent="globals/MinesView" pc="268438845" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="179" parent="globals/MinesView" pc="268438898" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="181" parent="globals/MinesView" pc="268438920" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="182" parent="globals/MinesView" pc="268438936" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="186" parent="globals/MinesView" pc="268438983" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="188" parent="globals/MinesView" pc="268439005" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="193" parent="globals/MinesView" pc="268439021" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="194" parent="globals/MinesView" pc="268439025" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="195" parent="globals/MinesView" pc="268439029" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="196" parent="globals/MinesView" pc="268439033" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="197" parent="globals/MinesView" pc="268439037" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="199" parent="globals/MinesView" pc="268439041" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="201" parent="globals/MinesView" pc="268439045" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="204" parent="globals/MinesView" pc="268439064" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="207" parent="globals/MinesView" pc="268439081" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="210" parent="globals/MinesView" pc="268439097" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="213" parent="globals/MinesView" pc="268439113" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="215" parent="globals/MinesView" pc="268439124" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="218" parent="globals/MinesView" pc="268439137" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="219" parent="globals/MinesView" pc="268439165" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="222" parent="globals/MinesView" pc="268439193" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="223" parent="globals/MinesView" pc="268439215" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="224" parent="globals/MinesView" pc="268439237" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="225" parent="globals/MinesView" pc="268439259" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="228" parent="globals/MinesView" pc="268439283" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="229" parent="globals/MinesView" pc="268439293" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="230" parent="globals/MinesView" pc="268439303" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="231" parent="globals/MinesView" pc="268439313" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="232" parent="globals/MinesView" pc="268439323" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="233" parent="globals/MinesView" pc="268439333" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="234" parent="globals/MinesView" pc="268439343" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="235" parent="globals/MinesView" pc="268439353" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="238" parent="globals/MinesView" pc="268439363" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="239" parent="globals/MinesView" pc="268439381" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="240" parent="globals/MinesView" pc="268439399" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="241" parent="globals/MinesView" pc="268439417" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="246" parent="globals/MinesView" pc="268439445" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="249" parent="globals/MinesView" pc="268439468" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="250" parent="globals/MinesView" pc="268439484" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="254" parent="globals/MinesView" pc="268439507" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="256" parent="globals/MinesView" pc="268439530" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesView.mc" id="43" lineNum="257" parent="globals/MinesView" pc="268439545" symbol="onUpdate"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="56" parent="globals/MinesEngine" pc="268439569" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="58" parent="globals/MinesEngine" pc="268439571" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="59" parent="globals/MinesEngine" pc="268439579" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="61" parent="globals/MinesEngine" pc="268439588" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="63" parent="globals/MinesEngine" pc="268439608" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="44" lineNum="65" parent="globals/MinesEngine" pc="268439617" symbol="loadState"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="45" lineNum="195" parent="globals/MinesEngine" pc="268439627" symbol="getCursor"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="45" lineNum="197" parent="globals/MinesEngine" pc="268439629" symbol="getCursor"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="84" parent="globals/MinesEngine" pc="268439635" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="86" parent="globals/MinesEngine" pc="268439637" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="88" parent="globals/MinesEngine" pc="268439655" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="90" parent="globals/MinesEngine" pc="268439678" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="91" parent="globals/MinesEngine" pc="268439687" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="46" lineNum="97" parent="globals/MinesEngine" pc="268439700" symbol="discoverCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="47" lineNum="79" parent="globals/MinesEngine" pc="268439708" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="47" lineNum="81" parent="globals/MinesEngine" pc="268439710" symbol="setFlag"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="101" parent="globals/MinesEngine" pc="268439729" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="103" parent="globals/MinesEngine" pc="268439732" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="105" parent="globals/MinesEngine" pc="268439742" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="107" parent="globals/MinesEngine" pc="268439756" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="108" parent="globals/MinesEngine" pc="268439765" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="113" parent="globals/MinesEngine" pc="268439777" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="115" parent="globals/MinesEngine" pc="268439798" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="117" parent="globals/MinesEngine" pc="268439803" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="124" parent="globals/MinesEngine" pc="268439851" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="126" parent="globals/MinesEngine" pc="268439870" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="128" parent="globals/MinesEngine" pc="268439873" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="130" parent="globals/MinesEngine" pc="268439889" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="133" parent="globals/MinesEngine" pc="268439958" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="135" parent="globals/MinesEngine" pc="268439961" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="137" parent="globals/MinesEngine" pc="268439979" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="146" parent="globals/MinesEngine" pc="268440003" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="148" parent="globals/MinesEngine" pc="268440010" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="149" parent="globals/MinesEngine" pc="268440061" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="48" lineNum="154" parent="globals/MinesEngine" pc="268440079" symbol="checkWinCondition"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="49" lineNum="74" parent="globals/MinesEngine" pc="268440100" symbol="getCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="49" lineNum="76" parent="globals/MinesEngine" pc="268440102" symbol="getCell"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="50" lineNum="210" parent="globals/MinesEngine" pc="268440120" symbol="getField"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="50" lineNum="212" parent="globals/MinesEngine" pc="268440122" symbol="getField"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="160" parent="globals/MinesEngine" pc="268440128" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="164" parent="globals/MinesEngine" pc="268440131" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="166" parent="globals/MinesEngine" pc="268440134" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="168" parent="globals/MinesEngine" pc="268440154" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="170" parent="globals/MinesEngine" pc="268440174" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="172" parent="globals/MinesEngine" pc="268440205" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="175" parent="globals/MinesEngine" pc="268440223" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="51" lineNum="176" parent="globals/MinesEngine" pc="268440230" symbol="update"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="52" lineNum="205" parent="globals/MinesEngine" pc="268440258" symbol="getStatus"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="52" lineNum="207" parent="globals/MinesEngine" pc="268440260" symbol="getStatus"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="53" lineNum="200" parent="globals/MinesEngine" pc="268440266" symbol="setStatus"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="53" lineNum="202" parent="globals/MinesEngine" pc="268440268" symbol="setStatus"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="54" lineNum="215" parent="globals/MinesEngine" pc="268440278" symbol="getSecondsElapsed"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="54" lineNum="217" parent="globals/MinesEngine" pc="268440280" symbol="getSecondsElapsed"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="55" lineNum="34" parent="globals/MinesEngine" pc="268440286" symbol="timerCallback"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="55" lineNum="36" parent="globals/MinesEngine" pc="268440288" symbol="timerCallback"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="55" lineNum="38" parent="globals/MinesEngine" pc="268440298" symbol="timerCallback"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="55" lineNum="39" parent="globals/MinesEngine" pc="268440313" symbol="timerCallback"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="55" lineNum="44" parent="globals/MinesEngine" pc="268440325" symbol="timerCallback"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="56" lineNum="184" parent="globals/MinesEngine" pc="268440338" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="56" lineNum="186" parent="globals/MinesEngine" pc="268440340" symbol="cellExists"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="57" lineNum="69" parent="globals/MinesEngine" pc="268440358" symbol="getFieldSize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="57" lineNum="71" parent="globals/MinesEngine" pc="268440360" symbol="getFieldSize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="58" lineNum="49" parent="globals/MinesEngine" pc="268440372" symbol="stop"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="58" lineNum="51" parent="globals/MinesEngine" pc="268440374" symbol="stop"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="58" lineNum="52" parent="globals/MinesEngine" pc="268440383" symbol="stop"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="59" lineNum="189" parent="globals/MinesEngine" pc="268440396" symbol="setCursor"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="59" lineNum="191" parent="globals/MinesEngine" pc="268440398" symbol="setCursor"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="59" lineNum="192" parent="globals/MinesEngine" pc="268440407" symbol="setCursor"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="17" parent="globals/MinesEngine" pc="268440418" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="19" parent="globals/MinesEngine" pc="268440420" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="21" parent="globals/MinesEngine" pc="268440453" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="23" parent="globals/MinesEngine" pc="268440463" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="24" parent="globals/MinesEngine" pc="268440471" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="26" parent="globals/MinesEngine" pc="268440480" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="28" parent="globals/MinesEngine" pc="268440488" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="30" parent="globals/MinesEngine" pc="268440496" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesEngine.mc" id="60" lineNum="31" parent="globals/MinesEngine" pc="268440525" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="61" lineNum="32" parent="globals/MinesMenu" pc="268440557" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="61" lineNum="34" parent="globals/MinesMenu" pc="268440559" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="14" parent="globals/MinesDelegate" pc="268440590" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="16" parent="globals/MinesDelegate" pc="268440593" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="18" parent="globals/MinesDelegate" pc="268440617" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="20" parent="globals/MinesDelegate" pc="268440661" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="21" parent="globals/MinesDelegate" pc="268440680" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="23" parent="globals/MinesDelegate" pc="268440730" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="24" parent="globals/MinesDelegate" pc="268440749" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="26" parent="globals/MinesDelegate" pc="268440813" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="27" parent="globals/MinesDelegate" pc="268440840" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="29" parent="globals/MinesDelegate" pc="268440886" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="30" parent="globals/MinesDelegate" pc="268440913" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="32" parent="globals/MinesDelegate" pc="268440959" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="33" parent="globals/MinesDelegate" pc="268440986" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="35" parent="globals/MinesDelegate" pc="268441032" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="36" parent="globals/MinesDelegate" pc="268441059" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="38" parent="globals/MinesDelegate" pc="268441105" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="40" parent="globals/MinesDelegate" pc="268441126" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="42" parent="globals/MinesDelegate" pc="268441145" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="44" parent="globals/MinesDelegate" pc="268441161" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="46" parent="globals/MinesDelegate" pc="268441218" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="56" parent="globals/MinesDelegate" pc="268441328" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="58" parent="globals/MinesDelegate" pc="268441372" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="62" lineNum="60" parent="globals/MinesDelegate" pc="268441411" symbol="onMenu"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="203" parent="globals/MinesDelegate" pc="268441413" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="205" parent="globals/MinesDelegate" pc="268441416" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="208" parent="globals/MinesDelegate" pc="268441438" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="210" parent="globals/MinesDelegate" pc="268441460" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="212" parent="globals/MinesDelegate" pc="268441479" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="214" parent="globals/MinesDelegate" pc="268441508" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="217" parent="globals/MinesDelegate" pc="268441519" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="63" lineNum="220" parent="globals/MinesDelegate" pc="268441521" symbol="onHold"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="151" parent="globals/MinesDelegate" pc="268441523" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="155" parent="globals/MinesDelegate" pc="268441526" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="157" parent="globals/MinesDelegate" pc="268441545" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="159" parent="globals/MinesDelegate" pc="268441567" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="161" parent="globals/MinesDelegate" pc="268441580" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="163" parent="globals/MinesDelegate" pc="268441599" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="166" parent="globals/MinesDelegate" pc="268441634" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="168" parent="globals/MinesDelegate" pc="268441646" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="169" parent="globals/MinesDelegate" pc="268441665" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="172" parent="globals/MinesDelegate" pc="268441703" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="174" parent="globals/MinesDelegate" pc="268441716" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="175" parent="globals/MinesDelegate" pc="268441735" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="178" parent="globals/MinesDelegate" pc="268441773" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="180" parent="globals/MinesDelegate" pc="268441786" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="181" parent="globals/MinesDelegate" pc="268441805" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="184" parent="globals/MinesDelegate" pc="268441840" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="64" lineNum="187" parent="globals/MinesDelegate" pc="268441851" symbol="onSwipe"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="65" lineNum="9" parent="globals/MinesDelegate" pc="268441853" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="65" lineNum="11" parent="globals/MinesDelegate" pc="268441855" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="66" lineNum="190" parent="globals/MinesDelegate" pc="268441868" symbol="onTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="66" lineNum="193" parent="globals/MinesDelegate" pc="268441871" symbol="onTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="66" lineNum="194" parent="globals/MinesDelegate" pc="268441882" symbol="onTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="66" lineNum="198" parent="globals/MinesDelegate" pc="268441894" symbol="onTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="66" lineNum="200" parent="globals/MinesDelegate" pc="268441918" symbol="onTap"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="63" parent="globals/MinesDelegate" pc="268441920" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="69" parent="globals/MinesDelegate" pc="268441923" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="71" parent="globals/MinesDelegate" pc="268441949" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="74" parent="globals/MinesDelegate" pc="268441971" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="75" parent="globals/MinesDelegate" pc="268441990" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="77" parent="globals/MinesDelegate" pc="268442019" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="80" parent="globals/MinesDelegate" pc="268442033" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="82" parent="globals/MinesDelegate" pc="268442079" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="83" parent="globals/MinesDelegate" pc="268442097" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="84" parent="globals/MinesDelegate" pc="268442110" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="86" parent="globals/MinesDelegate" pc="268442166" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="91" parent="globals/MinesDelegate" pc="268442177" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="93" parent="globals/MinesDelegate" pc="268442190" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="96" parent="globals/MinesDelegate" pc="268442212" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="98" parent="globals/MinesDelegate" pc="268442231" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="100" parent="globals/MinesDelegate" pc="268442260" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="105" parent="globals/MinesDelegate" pc="268442271" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="107" parent="globals/MinesDelegate" pc="268442284" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesDelegate.mc" id="67" lineNum="136" parent="globals/MinesDelegate" pc="268442299" symbol="onKey"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="68" lineNum="43" parent="globals/MinesMenuDelegate" pc="268442301" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="68" lineNum="45" parent="globals/MinesMenuDelegate" pc="268442303" symbol="initialize"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="50" parent="globals/MinesMenuDelegate" pc="268442316" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="52" parent="globals/MinesMenuDelegate" pc="268442319" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="54" parent="globals/MinesMenuDelegate" pc="268442334" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="57" parent="globals/MinesMenuDelegate" pc="268442363" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="60" parent="globals/MinesMenuDelegate" pc="268442386" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="61" parent="globals/MinesMenuDelegate" pc="268442401" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="66" parent="globals/MinesMenuDelegate" pc="268442417" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="68" parent="globals/MinesMenuDelegate" pc="268442440" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="69" parent="globals/MinesMenuDelegate" pc="268442469" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="71" parent="globals/MinesMenuDelegate" pc="268442498" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="72" parent="globals/MinesMenuDelegate" pc="268442516" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="73" parent="globals/MinesMenuDelegate" pc="268442529" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="75" parent="globals/MinesMenuDelegate" pc="268442585" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="77" parent="globals/MinesMenuDelegate" pc="268442600" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="80" parent="globals/MinesMenuDelegate" pc="268442612" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="83" parent="globals/MinesMenuDelegate" pc="268442635" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="85" parent="globals/MinesMenuDelegate" pc="268442648" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="87" parent="globals/MinesMenuDelegate" pc="268442663" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="91" parent="globals/MinesMenuDelegate" pc="268442675" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="94" parent="globals/MinesMenuDelegate" pc="268442698" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="96" parent="globals/MinesMenuDelegate" pc="268442711" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="98" parent="globals/MinesMenuDelegate" pc="268442726" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="101" parent="globals/MinesMenuDelegate" pc="268442738" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="103" parent="globals/MinesMenuDelegate" pc="268442761" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="105" parent="globals/MinesMenuDelegate" pc="268442780" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="107" parent="globals/MinesMenuDelegate" pc="268442784" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="109" parent="globals/MinesMenuDelegate" pc="268442822" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="112" parent="globals/MinesMenuDelegate" pc="268442826" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="114" parent="globals/MinesMenuDelegate" pc="268442842" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="116" parent="globals/MinesMenuDelegate" pc="268442862" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="121" parent="globals/MinesMenuDelegate" pc="268442894" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="123" parent="globals/MinesMenuDelegate" pc="268442917" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="125" parent="globals/MinesMenuDelegate" pc="268442936" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="127" parent="globals/MinesMenuDelegate" pc="268442946" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/source/MinesMenuDelegate.mc" id="69" lineNum="129" parent="globals/MinesMenuDelegate" pc="268442966" symbol="onSelect"/>
+        <entry filename="/home/max/git/mines-connectiq/builds/gen/006-B3843-00/source/Rez.mcgen" id="70" lineNum="17" parent="globals/Rez/Layouts" pc="268442984" symbol="MainLayout"/>
+        <entry filename="/home/max/git/mines-connectiq/builds/gen/006-B3843-00/source/Rez.mcgen" id="70" lineNum="18" parent="globals/Rez/Layouts" pc="268442994" symbol="MainLayout"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="11" object="true" symbol="MinesMenuDelegate"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="52" method="true" symbol="getFieldSize"/>
+        <entry id="34" method="true" symbol="setCells"/>
+        <entry id="10" object="true" symbol="MinesMenu"/>
+        <entry id="33" method="true" symbol="setCell"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="8391333" symbol="delegate"/>
+        <entry field="true" id="14" symbol="engine"/>
+        <entry id="61" method="true" symbol="MainLayout"/>
+        <entry id="57" method="true" symbol="setStatus"/>
+        <entry id="28" method="true" symbol="getDiscoveredCell"/>
+        <entry id="29" method="true" symbol="getDiscoveredCells"/>
+        <entry id="8392220" method="true" symbol="getVectorFont"/>
+        <entry field="true" id="22" symbol="&lt;globals/Field/&lt;&gt;cells&gt;"/>
+        <entry id="41" method="true" symbol="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="8388782" method="true" symbol="size"/>
+        <entry id="54" method="true" symbol="getStatus"/>
+        <entry id="27" method="true" symbol="getCells"/>
+        <entry field="true" id="63" symbol="AppName"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8389080" method="true" symbol="onMenu"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry id="21" method="true" symbol="cellExists"/>
+        <entry id="42" method="true" symbol="handleTap"/>
+        <entry field="true" id="55" symbol="&lt;globals/MinesEngine/&lt;&gt;seconds_count&gt;"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="9" object="true" symbol="MinesEngine"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="15" method="true" symbol="loadGame"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry field="true" id="46" symbol="screen_width"/>
+        <entry id="8389630" method="true" symbol="getSize"/>
+        <entry field="true" id="49" symbol="&lt;globals/MinesEngine/&lt;&gt;game_status&gt;"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="37" method="true" symbol="setFlag"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry id="35" method="true" symbol="setDiscoveredCell"/>
+        <entry id="7" object="true" symbol="MinesApp"/>
+        <entry field="true" id="25" symbol="&lt;globals/Field/&lt;&gt;discovered_cells&gt;"/>
+        <entry field="true" id="62" symbol="custom_font_small"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="18" method="true" symbol="saveGame"/>
+        <entry id="8388699" method="true" symbol="stop"/>
+        <entry field="true" id="40" symbol="cell_size"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8392219" symbol="face"/>
+        <entry id="59" method="true" symbol="timerCallback"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry id="23" method="true" symbol="checkWinCondition"/>
+        <entry id="26" method="true" symbol="getCell"/>
+        <entry field="true" id="60" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry field="true" id="58" symbol="&lt;globals/MinesEngine/&lt;&gt;timer&gt;"/>
+        <entry id="56" method="true" symbol="setCursor"/>
+        <entry id="36" method="true" symbol="setDiscoveredCells"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="53" method="true" symbol="getSecondsElapsed"/>
+        <entry field="true" id="38" symbol="&lt;globals/Field/&lt;&gt;size&gt;"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="24" method="true" symbol="discoverCell"/>
+        <entry id="13" symbol="field_colors"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="44" symbol="position_y"/>
+        <entry field="true" id="43" symbol="position_x"/>
+        <entry field="true" id="19" symbol="view"/>
+        <entry id="12" object="true" symbol="MinesView"/>
+        <entry field="true" id="48" symbol="&lt;globals/MinesEngine/&lt;&gt;field&gt;"/>
+        <entry field="true" id="32" symbol="&lt;globals/Field/&lt;&gt;number_mines&gt;"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389863" object="true" symbol="Field"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="31" method="true" symbol="loadState"/>
+        <entry id="8389097" method="true" symbol="onKey"/>
+        <entry id="50" method="true" symbol="getCursor"/>
+        <entry id="30" method="true" symbol="getNMines"/>
+        <entry field="true" id="47" symbol="&lt;globals/MinesEngine/&lt;&gt;cursor_pos&gt;"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry id="20" module="true" symbol="Layouts"/>
+        <entry field="true" id="45" symbol="screen_height"/>
+        <entry id="8" object="true" symbol="MinesDelegate"/>
+        <entry field="true" id="17" symbol="n_mines"/>
+        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="51" method="true" symbol="getField"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="16" symbol="n_cells"/>
+        <entry id="8390514" method="true" symbol="update"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+        <entry id="39" method="true" symbol="uncover"/>
+        <entry id="8389099" method="true" symbol="onHold"/>
+        <entry id="8389101" method="true" symbol="onSwipe"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435692" name="size" stackId="1" startPc="268435574"/>
+        <entry endPc="268435692" name="cells" stackId="2" startPc="268435574"/>
+        <entry endPc="268435692" name="cells_disc" stackId="3" startPc="268435574"/>
+        <entry endPc="268435692" name="secs_elapsed" stackId="4" startPc="268435574"/>
+        <entry endPc="268435692" name="status" stackId="5" startPc="268435574"/>
+        <entry arg="true" endPc="268435978" name="state" stackId="1" startPc="268435969"/>
+        <entry endPc="268436127" name="field" stackId="1" startPc="268435982"/>
+        <entry arg="true" endPc="268436158" name="s" stackId="1" startPc="268436129"/>
+        <entry arg="true" endPc="268436158" name="c_cells" stackId="2" startPc="268436129"/>
+        <entry arg="true" endPc="268436158" name="c_cellsdisc" stackId="3" startPc="268436129"/>
+        <entry arg="true" endPc="268436170" name="c" stackId="1" startPc="268436159"/>
+        <entry arg="true" endPc="268436438" name="x" stackId="1" startPc="268436171"/>
+        <entry arg="true" endPc="268436438" name="y" stackId="2" startPc="268436171"/>
+        <entry endPc="268436416" name="j" stackId="4" startPc="268436309"/>
+        <entry endPc="268436515" name="i" stackId="1" startPc="268436462"/>
+        <entry arg="true" endPc="268436602" name="x" stackId="1" startPc="268436518"/>
+        <entry arg="true" endPc="268436602" name="y" stackId="2" startPc="268436518"/>
+        <entry arg="true" endPc="268436622" name="x" stackId="1" startPc="268436603"/>
+        <entry arg="true" endPc="268436622" name="y" stackId="2" startPc="268436603"/>
+        <entry arg="true" endPc="268436659" name="x" stackId="1" startPc="268436638"/>
+        <entry arg="true" endPc="268436659" name="y" stackId="2" startPc="268436638"/>
+        <entry arg="true" endPc="268436659" name="val" stackId="3" startPc="268436638"/>
+        <entry arg="true" endPc="268436681" name="x" stackId="1" startPc="268436660"/>
+        <entry arg="true" endPc="268436681" name="y" stackId="2" startPc="268436660"/>
+        <entry arg="true" endPc="268436681" name="val" stackId="3" startPc="268436660"/>
+        <entry arg="true" endPc="268436723" name="x" stackId="1" startPc="268436682"/>
+        <entry arg="true" endPc="268436723" name="y" stackId="2" startPc="268436682"/>
+        <entry arg="true" endPc="268436735" name="c" stackId="1" startPc="268436724"/>
+        <entry arg="true" endPc="268436755" name="x" stackId="1" startPc="268436736"/>
+        <entry arg="true" endPc="268436755" name="y" stackId="2" startPc="268436736"/>
+        <entry arg="true" endPc="268437205" name="s_field" stackId="1" startPc="268436780"/>
+        <entry arg="true" endPc="268437205" name="n_mines" stackId="2" startPc="268436780"/>
+        <entry endPc="268436887" name="i" stackId="3" startPc="268436859"/>
+        <entry endPc="268436995" name="i" stackId="4" startPc="268436899"/>
+        <entry endPc="268436985" name="c" stackId="5" startPc="268436899"/>
+        <entry endPc="268437204" name="x" stackId="6" startPc="268437010"/>
+        <entry endPc="268437194" name="y" stackId="7" startPc="268437024"/>
+        <entry endPc="268437174" name="j" stackId="9" startPc="268437066"/>
+        <entry arg="true" endPc="268437303" name="x" stackId="1" startPc="268437214"/>
+        <entry arg="true" endPc="268437303" name="y" stackId="2" startPc="268437214"/>
+        <entry arg="true" endPc="268437339" name="dc" stackId="1" startPc="268437304"/>
+        <entry arg="true" endPc="268437608" name="x" stackId="1" startPc="268437340"/>
+        <entry arg="true" endPc="268437608" name="y" stackId="2" startPc="268437340"/>
+        <entry endPc="268437607" name="n_cells" stackId="3" startPc="268437343"/>
+        <entry endPc="268437607" name="curs" stackId="4" startPc="268437343"/>
+        <entry endPc="268437607" name="iconX" stackId="5" startPc="268437495"/>
+        <entry endPc="268437607" name="iconY" stackId="6" startPc="268437495"/>
+        <entry endPc="268437607" name="dx" stackId="7" startPc="268437495"/>
+        <entry endPc="268437607" name="dy" stackId="8" startPc="268437495"/>
+        <entry endPc="268437607" name="distanceSquared" stackId="9" startPc="268437495"/>
+        <entry arg="true" endPc="268439568" name="dc" stackId="1" startPc="268437624"/>
+        <entry endPc="268439567" name="n_cells" stackId="2" startPc="268437627"/>
+        <entry endPc="268439567" name="ratio" stackId="3" startPc="268437627"/>
+        <entry endPc="268439567" name="center_x" stackId="4" startPc="268437627"/>
+        <entry endPc="268439567" name="center_y" stackId="5" startPc="268437627"/>
+        <entry endPc="268439567" name="target_field_width" stackId="6" startPc="268437627"/>
+        <entry endPc="268439567" name="target_field_height" stackId="7" startPc="268437627"/>
+        <entry endPc="268439567" name="cursor_pos" stackId="8" startPc="268437627"/>
+        <entry endPc="268439567" name="frame_width" stackId="9" startPc="268437627"/>
+        <entry endPc="268438828" name="x" stackId="10" startPc="268437920"/>
+        <entry endPc="268438818" name="y" stackId="11" startPc="268437931"/>
+        <entry endPc="268438808" name="cell" stackId="12" startPc="268437931"/>
+        <entry endPc="268438808" name="font_size" stackId="13" startPc="268437931"/>
+        <entry endPc="268438808" name="font" stackId="14" startPc="268437931"/>
+        <entry endPc="268438744" name="current_cell" stackId="15" startPc="268438559"/>
+        <entry endPc="268438744" name="text_color" stackId="16" startPc="268438559"/>
+        <entry endPc="268439434" name="angle" stackId="25" startPc="268439124"/>
+        <entry endPc="268439434" name="midX" stackId="26" startPc="268439124"/>
+        <entry endPc="268439434" name="midY" stackId="27" startPc="268439124"/>
+        <entry endPc="268439434" name="dx" stackId="28" startPc="268439124"/>
+        <entry endPc="268439434" name="dy" stackId="29" startPc="268439124"/>
+        <entry endPc="268439434" name="px" stackId="30" startPc="268439124"/>
+        <entry endPc="268439434" name="py" stackId="31" startPc="268439124"/>
+        <entry endPc="268439434" name="x1" stackId="32" startPc="268439124"/>
+        <entry endPc="268439434" name="y1" stackId="33" startPc="268439124"/>
+        <entry endPc="268439434" name="x2" stackId="34" startPc="268439124"/>
+        <entry endPc="268439434" name="y2" stackId="35" startPc="268439124"/>
+        <entry endPc="268439434" name="x3" stackId="36" startPc="268439124"/>
+        <entry endPc="268439434" name="y3" stackId="37" startPc="268439124"/>
+        <entry endPc="268439434" name="x4" stackId="38" startPc="268439124"/>
+        <entry endPc="268439434" name="y4" stackId="39" startPc="268439124"/>
+        <entry arg="true" endPc="268439626" name="size" stackId="1" startPc="268439569"/>
+        <entry arg="true" endPc="268439626" name="c_cells" stackId="2" startPc="268439569"/>
+        <entry arg="true" endPc="268439626" name="c_cellsdisc" stackId="3" startPc="268439569"/>
+        <entry arg="true" endPc="268439626" name="seconds_elapsed" stackId="4" startPc="268439569"/>
+        <entry arg="true" endPc="268439626" name="status" stackId="5" startPc="268439569"/>
+        <entry arg="true" endPc="268439707" name="x" stackId="1" startPc="268439635"/>
+        <entry arg="true" endPc="268439707" name="y" stackId="2" startPc="268439635"/>
+        <entry arg="true" endPc="268439728" name="x" stackId="1" startPc="268439708"/>
+        <entry arg="true" endPc="268439728" name="y" stackId="2" startPc="268439708"/>
+        <entry endPc="268440098" name="records" stackId="1" startPc="268439756"/>
+        <entry endPc="268440078" name="is_set" stackId="2" startPc="268439851"/>
+        <entry endPc="268440002" name="i" stackId="3" startPc="268439889"/>
+        <entry arg="true" endPc="268440119" name="x" stackId="1" startPc="268440100"/>
+        <entry arg="true" endPc="268440119" name="y" stackId="2" startPc="268440100"/>
+        <entry endPc="268440256" name="counter" stackId="1" startPc="268440131"/>
+        <entry endPc="268440256" name="x" stackId="2" startPc="268440154"/>
+        <entry endPc="268440246" name="y" stackId="3" startPc="268440174"/>
+        <entry arg="true" endPc="268440277" name="status" stackId="1" startPc="268440266"/>
+        <entry arg="true" endPc="268440357" name="x" stackId="1" startPc="268440338"/>
+        <entry arg="true" endPc="268440357" name="y" stackId="2" startPc="268440338"/>
+        <entry arg="true" endPc="268440417" name="x" stackId="1" startPc="268440396"/>
+        <entry arg="true" endPc="268440417" name="y" stackId="2" startPc="268440396"/>
+        <entry arg="true" endPc="268440556" name="s_field" stackId="1" startPc="268440418"/>
+        <entry arg="true" endPc="268440556" name="n_mines" stackId="2" startPc="268440418"/>
+        <entry arg="true" endPc="268441522" name="clickEvent" stackId="1" startPc="268441413"/>
+        <entry endPc="268441518" name="cursor_pos" stackId="2" startPc="268441460"/>
+        <entry arg="true" endPc="268441852" name="swipeEvent" stackId="1" startPc="268441523"/>
+        <entry endPc="268441633" name="cursor_pos" stackId="3" startPc="268441580"/>
+        <entry endPc="268441702" name="cursor_pos" stackId="4" startPc="268441646"/>
+        <entry endPc="268441772" name="cursor_pos" stackId="5" startPc="268441716"/>
+        <entry endPc="268441839" name="cursor_pos" stackId="6" startPc="268441786"/>
+        <entry arg="true" endPc="268441919" name="clickEvent" stackId="1" startPc="268441868"/>
+        <entry arg="true" endPc="268442300" name="keyEvent" stackId="1" startPc="268441920"/>
+        <entry endPc="268442029" name="cursor_pos" stackId="2" startPc="268441971"/>
+        <entry endPc="268442270" name="cursor_pos" stackId="3" startPc="268442212"/>
+        <entry arg="true" endPc="268442983" name="menuItem" stackId="1" startPc="268442316"/>
+        <entry endPc="268442892" name="value" stackId="2" startPc="268442761"/>
+        <entry endPc="268442892" name="max_size" stackId="3" startPc="268442761"/>
+        <entry endPc="268442892" name="new_value" stackId="4" startPc="268442761"/>
+        <entry endPc="268442982" name="value" stackId="5" startPc="268442917"/>
+        <entry endPc="268442982" name="new_value" stackId="6" startPc="268442917"/>
+        <entry arg="true" endPc="268442996" name="dc" stackId="1" startPc="268442984"/>
+    </localVars>
+    <deviceInfo deviceVersion="8fc30743a4191ec19bcafa28e3ffcc2b5a958a17" partNumber="006-B3843-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="custom_font_small"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="67" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/MinesApp" offset="252" parentId="globals" symbolId="MinesApp" type="class"/>
+        <dataEntry label="globals/Rez" offset="386" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/Field" offset="448" parentId="globals" symbolId="Field" type="class"/>
+        <dataEntry label="globals/MinesView" offset="672" parentId="globals" symbolId="MinesView" type="class"/>
+        <dataEntry label="globals/MinesEngine" offset="815" parentId="globals" symbolId="MinesEngine" type="class"/>
+        <dataEntry label="globals/MinesMenu" offset="1048" parentId="globals" symbolId="MinesMenu" type="class"/>
+        <dataEntry label="globals/MinesDelegate" offset="1092" parentId="globals" symbolId="MinesDelegate" type="class"/>
+        <dataEntry label="globals/MinesMenuDelegate" offset="1181" parentId="globals" symbolId="MinesMenuDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1234" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1269" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="1304" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1339" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435481" name="&lt;init&gt;" parent="MinesApp" startPc="268435470">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435501" name="&lt;init&gt;" parent="Rez" startPc="268435482">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Field">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435513" name="&lt;init&gt;" parent="MinesView" startPc="268435502">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="MinesEngine">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435534" name="getApp" startPc="268435514">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435546" name="&lt;init&gt;" parent="MinesMenu" startPc="268435535">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435558" name="&lt;init&gt;" parent="MinesDelegate" startPc="268435547">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435570" name="&lt;init&gt;" parent="MinesMenuDelegate" startPc="268435559">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435693" name="loadGame" parent="MinesApp" startPc="268435571">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStart" parent="MinesApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435774" name="getInitialView" parent="MinesApp" startPc="268435694">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435968" name="initialize" parent="MinesApp" startPc="268435775">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435978" name="onStop" parent="MinesApp" startPc="268435969">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436128" name="saveGame" parent="MinesApp" startPc="268435979">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436158" name="loadState" parent="Field" startPc="268436129">
+            <param id="s"/>
+            <param id="c_cells"/>
+            <param id="c_cellsdisc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436170" name="setCells" parent="Field" startPc="268436159">
+            <param id="c"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436438" name="discoverCell" parent="Field" startPc="268436171">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436517" name="checkWinCondition" parent="Field" startPc="268436439">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436602" name="setFlag" parent="Field" startPc="268436518">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436622" name="getCell" parent="Field" startPc="268436603">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436637" name="uncover" parent="Field" startPc="268436623">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436659" name="setDiscoveredCell" parent="Field" startPc="268436638">
+            <param id="x"/>
+            <param id="y"/>
+            <param id="val"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436681" name="setCell" parent="Field" startPc="268436660">
+            <param id="x"/>
+            <param id="y"/>
+            <param id="val"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436723" name="cellExists" parent="Field" startPc="268436682">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436735" name="setDiscoveredCells" parent="Field" startPc="268436724">
+            <param id="c"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436755" name="getDiscoveredCell" parent="Field" startPc="268436736">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436763" name="getDiscoveredCells" parent="Field" startPc="268436756">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436771" name="getSize" parent="Field" startPc="268436764">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436779" name="getNMines" parent="Field" startPc="268436772">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437205" name="initialize" parent="Field" startPc="268436780">
+            <param id="s_field"/>
+            <param id="n_mines"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437213" name="getCells" parent="Field" startPc="268437206">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="private" endPc="268437303" name="&lt;globals/MinesView/&lt;&gt;getCursorPosTap&gt;" parent="MinesView" startPc="268437214">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="MinesView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437339" name="onLayout" parent="MinesView" startPc="268437304">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437608" name="handleTap" parent="MinesView" startPc="268437340">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437623" name="initialize" parent="MinesView" startPc="268437609">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="MinesView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439568" name="onUpdate" parent="MinesView" startPc="268437624">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439626" name="loadState" parent="MinesEngine" startPc="268439569">
+            <param id="size"/>
+            <param id="c_cells"/>
+            <param id="c_cellsdisc"/>
+            <param id="seconds_elapsed"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439634" name="getCursor" parent="MinesEngine" startPc="268439627">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439707" name="discoverCell" parent="MinesEngine" startPc="268439635">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439728" name="setFlag" parent="MinesEngine" startPc="268439708">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440099" name="checkWinCondition" parent="MinesEngine" startPc="268439729">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440119" name="getCell" parent="MinesEngine" startPc="268440100">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440127" name="getField" parent="MinesEngine" startPc="268440120">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440257" name="update" parent="MinesEngine" startPc="268440128">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440265" name="getStatus" parent="MinesEngine" startPc="268440258">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440277" name="setStatus" parent="MinesEngine" startPc="268440266">
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440285" name="getSecondsElapsed" parent="MinesEngine" startPc="268440278">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440337" name="timerCallback" parent="MinesEngine" startPc="268440286">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440357" name="cellExists" parent="MinesEngine" startPc="268440338">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440371" name="getFieldSize" parent="MinesEngine" startPc="268440358">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440395" name="stop" parent="MinesEngine" startPc="268440372">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440417" name="setCursor" parent="MinesEngine" startPc="268440396">
+            <param id="x"/>
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440556" name="initialize" parent="MinesEngine" startPc="268440418">
+            <param id="s_field"/>
+            <param id="n_mines"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440589" name="initialize" parent="MinesMenu" startPc="268440557">
+            <documentation>
+                <![CDATA[<div class="description"> Constructor<br/></div>]]>
+            </documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441412" name="onMenu" parent="MinesDelegate" startPc="268440590">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441522" name="onHold" parent="MinesDelegate" startPc="268441413">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441852" name="onSwipe" parent="MinesDelegate" startPc="268441523">
+            <param id="swipeEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441867" name="initialize" parent="MinesDelegate" startPc="268441853">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441919" name="onTap" parent="MinesDelegate" startPc="268441868">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442300" name="onKey" parent="MinesDelegate" startPc="268441920">
+            <param id="keyEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442315" name="initialize" parent="MinesMenuDelegate" startPc="268442301">
+            <documentation>
+                <![CDATA[<div class="description"> Constructor<br/></div>]]>
+            </documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442983" name="onSelect" parent="MinesMenuDelegate" startPc="268442316">
+            <param id="menuItem"/>
+            <documentation>
+                <![CDATA[<div class="description"> Handle a menu item being selected<br/> <div class="param"> menuItem The menu item selected</div><br/></div>]]>
+            </documentation>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442996" name="MainLayout" parent="Layouts" startPc="268442984">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

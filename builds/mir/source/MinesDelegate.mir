@@ -1,0 +1,1181 @@
+[ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+import Toybox.System;
+[ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 6; @symbol_classdef = [MinesDelegate,6,6,19]; @symbol_extends<0> = [WatchUi,6,28,35]; @symbol_extends<1> = [BehaviorDelegate,6,36,52]; ]
+class MinesDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 6; ]
+    <init> {
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 6; ]
+    static
+    <init> {
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 9; @symbol_functiondef = [initialize,9,13,23]; ]
+    function initialize() as Void {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_10_4_12_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 11 8 ]
+        symbol [ BehaviorDelegate %tmp.2 11 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 11 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_10_4_12_4_stop:
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 14; @symbol_functiondef = [onMenu,14,13,19]; @symbol_return<0> = [Boolean,14,25,32]; ]
+    function onMenu() as Boolean {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 16 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_stop" ]
+        %menu.1 = local;
+        symbol [ menu %menu.1 16 12 16 ];
+        symbol [ $ %tmp.4 16 22 23 ];
+        %tmp.4 = getm $;
+        symbol [ MinesMenu %tmp.5 16 24 33 ];
+        %tmp.5 = getv %tmp.4 :MinesMenu;
+        %tmp.1 = newc %tmp.5 ();
+        lputv %menu.1 %tmp.1;
+        symbol [ menu %menu.1 16 12 16 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 18 8 ]
+        %tmp.6 = lgetv %menu.1;
+        symbol [ menu %tmp.6 18 8 12 ];
+        symbol [ addItem %tmp.7 18 13 20 ];
+        %tmp.7 = getv function %tmp.6 :addItem;
+        symbol [ WatchUi %tmp.10 18 25 32 ];
+        %tmp.10 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.11 18 33 41 ];
+        %tmp.11 = getv function ? %tmp.10 :MenuItem;
+        %tmp.12 = "New Game";
+        %tmp.13 = null;
+        %tmp.14 = "NewGame";
+        %tmp.15 = null;
+        %tmp.8 = newc %tmp.11 (%tmp.12, %tmp.13, %tmp.14, %tmp.15);
+        invoke %tmp.6 %tmp.7(%tmp.8);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 20 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_stop" ]
+        %val.2 = local;
+        symbol [ val %val.2 20 12 15 ];
+        symbol [ Application %tmp.17 20 18 29 ];
+        %tmp.17 = getv ? :Application;
+        symbol [ Properties %tmp.18 20 30 40 ];
+        %tmp.18 = getv %tmp.17 :Properties;
+        symbol [ getValue %tmp.19 20 41 49 ];
+        %tmp.19 = getv function %tmp.18 :getValue;
+        %tmp.20 = "NumberMines";
+        %tmp.21 = invoke %tmp.18 %tmp.19(%tmp.20);
+        %tmp.22 = as %tmp.21 Number;
+        symbol [ Number %tmp.22 20 68 74 ];
+        lputv %val.2 %tmp.22;
+        symbol [ val %val.2 20 12 15 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 21 8 ]
+        %tmp.23 = lgetv %menu.1;
+        symbol [ menu %tmp.23 21 8 12 ];
+        symbol [ addItem %tmp.24 21 13 20 ];
+        %tmp.24 = getv function %tmp.23 :addItem;
+        symbol [ WatchUi %tmp.27 21 25 32 ];
+        %tmp.27 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.28 21 33 41 ];
+        %tmp.28 = getv function ? %tmp.27 :MenuItem;
+        %tmp.29 = "Number of Mines";
+        %tmp.30 = lgetv %val.2;
+        symbol [ val %tmp.30 21 61 64 ];
+        symbol [ toString %tmp.31 21 65 73 ];
+        %tmp.31 = getv function %tmp.30 :toString;
+        %tmp.32 = invoke %tmp.30 %tmp.31();
+        %tmp.33 = "NumberMines";
+        %tmp.34 = null;
+        %tmp.25 = newc %tmp.28 (%tmp.29, %tmp.32, %tmp.33, %tmp.34);
+        invoke %tmp.23 %tmp.24(%tmp.25);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 23 8 ]
+        symbol [ Application %tmp.36 23 14 25 ];
+        %tmp.36 = getv ? :Application;
+        symbol [ Properties %tmp.37 23 26 36 ];
+        %tmp.37 = getv %tmp.36 :Properties;
+        symbol [ getValue %tmp.38 23 37 45 ];
+        %tmp.38 = getv function %tmp.37 :getValue;
+        %tmp.39 = "SizeField";
+        %tmp.40 = invoke %tmp.37 %tmp.38(%tmp.39);
+        %tmp.41 = as %tmp.40 Number;
+        symbol [ Number %tmp.41 23 62 68 ];
+        lputv %val.2 %tmp.41;
+        symbol [ val %val.2 23 8 11 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 24 8 ]
+        %tmp.42 = lgetv %menu.1;
+        symbol [ menu %tmp.42 24 8 12 ];
+        symbol [ addItem %tmp.43 24 13 20 ];
+        %tmp.43 = getv function %tmp.42 :addItem;
+        symbol [ WatchUi %tmp.46 24 25 32 ];
+        %tmp.46 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.47 24 33 41 ];
+        %tmp.47 = getv function ? %tmp.46 :MenuItem;
+        %tmp.48 = "Board Size";
+        %tmp.49 = lgetv %val.2;
+        symbol [ val %tmp.49 24 56 59 ];
+        symbol [ toString %tmp.50 24 60 68 ];
+        %tmp.50 = getv function %tmp.49 :toString;
+        %tmp.51 = invoke %tmp.49 %tmp.50();
+        %tmp.52 = "x";
+        %tmp.53 = add %tmp.51 %tmp.52;
+        %tmp.54 = lgetv %val.2;
+        symbol [ val %tmp.54 24 75 78 ];
+        symbol [ toString %tmp.55 24 79 87 ];
+        %tmp.55 = getv function %tmp.54 :toString;
+        %tmp.56 = invoke %tmp.54 %tmp.55();
+        %tmp.57 = add %tmp.53 %tmp.56;
+        %tmp.58 = "SizeField";
+        %tmp.59 = null;
+        %tmp.44 = newc %tmp.47 (%tmp.48, %tmp.57, %tmp.58, %tmp.59);
+        invoke %tmp.42 %tmp.43(%tmp.44);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 26 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_begin:
+        symbol [ Application %tmp.61 26 14 25 ];
+        %tmp.61 = getv ? :Application;
+        symbol [ Properties %tmp.62 26 26 36 ];
+        %tmp.62 = getv %tmp.61 :Properties;
+        symbol [ getValue %tmp.63 26 37 45 ];
+        %tmp.63 = getv function %tmp.62 :getValue;
+        %tmp.64 = "UseTouchTap";
+        %tmp.65 = invoke %tmp.62 %tmp.63(%tmp.64);
+        bf %tmp.65 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_false;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_true:
+        %tmp.66 = true;
+        push %tmp.66;
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_false:
+        %tmp.67 = false;
+        push %tmp.67;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_end:
+        %tmp.68 = phi [%tmp.65 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_begin] [%tmp.66 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_true] [%tmp.67 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_false] [%tmp.68 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_26_14_26_70_end];
+        lputv %val.2 %tmp.68;
+        symbol [ val %val.2 26 8 11 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 27 8 ]
+        %tmp.69 = lgetv %menu.1;
+        symbol [ menu %tmp.69 27 8 12 ];
+        symbol [ addItem %tmp.70 27 13 20 ];
+        %tmp.70 = getv function %tmp.69 :addItem;
+        symbol [ WatchUi %tmp.73 27 25 32 ];
+        %tmp.73 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.74 27 33 47 ];
+        %tmp.74 = getv function ? %tmp.73 :ToggleMenuItem;
+        %tmp.75 = "Tap to Select";
+        %tmp.76 = null;
+        %tmp.77 = "UseTouchTap";
+        %tmp.78 = lgetv %val.2;
+        symbol [ val %tmp.78 27 86 89 ];
+        %tmp.79 = null;
+        %tmp.71 = newc %tmp.74 (%tmp.75, %tmp.76, %tmp.77, %tmp.78, %tmp.79);
+        invoke %tmp.69 %tmp.70(%tmp.71);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 29 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_begin:
+        symbol [ Application %tmp.81 29 14 25 ];
+        %tmp.81 = getv ? :Application;
+        symbol [ Properties %tmp.82 29 26 36 ];
+        %tmp.82 = getv %tmp.81 :Properties;
+        symbol [ getValue %tmp.83 29 37 45 ];
+        %tmp.83 = getv function %tmp.82 :getValue;
+        %tmp.84 = "UseTouchHold";
+        %tmp.85 = invoke %tmp.82 %tmp.83(%tmp.84);
+        bf %tmp.85 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_false;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_true:
+        %tmp.86 = true;
+        push %tmp.86;
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_false:
+        %tmp.87 = false;
+        push %tmp.87;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_end:
+        %tmp.88 = phi [%tmp.85 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_begin] [%tmp.86 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_true] [%tmp.87 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_false] [%tmp.88 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_29_14_29_71_end];
+        lputv %val.2 %tmp.88;
+        symbol [ val %val.2 29 8 11 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 30 8 ]
+        %tmp.89 = lgetv %menu.1;
+        symbol [ menu %tmp.89 30 8 12 ];
+        symbol [ addItem %tmp.90 30 13 20 ];
+        %tmp.90 = getv function %tmp.89 :addItem;
+        symbol [ WatchUi %tmp.93 30 25 32 ];
+        %tmp.93 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.94 30 33 47 ];
+        %tmp.94 = getv function ? %tmp.93 :ToggleMenuItem;
+        %tmp.95 = "Long Press Flag";
+        %tmp.96 = null;
+        %tmp.97 = "UseTouchHold";
+        %tmp.98 = lgetv %val.2;
+        symbol [ val %tmp.98 30 89 92 ];
+        %tmp.99 = null;
+        %tmp.91 = newc %tmp.94 (%tmp.95, %tmp.96, %tmp.97, %tmp.98, %tmp.99);
+        invoke %tmp.89 %tmp.90(%tmp.91);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 32 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_begin:
+        symbol [ Application %tmp.101 32 14 25 ];
+        %tmp.101 = getv ? :Application;
+        symbol [ Properties %tmp.102 32 26 36 ];
+        %tmp.102 = getv %tmp.101 :Properties;
+        symbol [ getValue %tmp.103 32 37 45 ];
+        %tmp.103 = getv function %tmp.102 :getValue;
+        %tmp.104 = "ShowTimer";
+        %tmp.105 = invoke %tmp.102 %tmp.103(%tmp.104);
+        bf %tmp.105 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_false;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_true:
+        %tmp.106 = true;
+        push %tmp.106;
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_false:
+        %tmp.107 = false;
+        push %tmp.107;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_end:
+        %tmp.108 = phi [%tmp.105 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_begin] [%tmp.106 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_true] [%tmp.107 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_false] [%tmp.108 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_32_14_32_68_end];
+        lputv %val.2 %tmp.108;
+        symbol [ val %val.2 32 8 11 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 33 8 ]
+        %tmp.109 = lgetv %menu.1;
+        symbol [ menu %tmp.109 33 8 12 ];
+        symbol [ addItem %tmp.110 33 13 20 ];
+        %tmp.110 = getv function %tmp.109 :addItem;
+        symbol [ WatchUi %tmp.113 33 25 32 ];
+        %tmp.113 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.114 33 33 47 ];
+        %tmp.114 = getv function ? %tmp.113 :ToggleMenuItem;
+        %tmp.115 = "Show Timer";
+        %tmp.116 = null;
+        %tmp.117 = "ShowTimer";
+        %tmp.118 = lgetv %val.2;
+        symbol [ val %tmp.118 33 81 84 ];
+        %tmp.119 = null;
+        %tmp.111 = newc %tmp.114 (%tmp.115, %tmp.116, %tmp.117, %tmp.118, %tmp.119);
+        invoke %tmp.109 %tmp.110(%tmp.111);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 35 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_begin:
+        symbol [ Application %tmp.121 35 14 25 ];
+        %tmp.121 = getv ? :Application;
+        symbol [ Properties %tmp.122 35 26 36 ];
+        %tmp.122 = getv %tmp.121 :Properties;
+        symbol [ getValue %tmp.123 35 37 45 ];
+        %tmp.123 = getv function %tmp.122 :getValue;
+        %tmp.124 = "ShowSettingsButton";
+        %tmp.125 = invoke %tmp.122 %tmp.123(%tmp.124);
+        bf %tmp.125 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_false;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_true:
+        %tmp.126 = true;
+        push %tmp.126;
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_false:
+        %tmp.127 = false;
+        push %tmp.127;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_end:
+        %tmp.128 = phi [%tmp.125 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_begin] [%tmp.126 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_true] [%tmp.127 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_false] [%tmp.128 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_35_14_35_77_end];
+        lputv %val.2 %tmp.128;
+        symbol [ val %val.2 35 8 11 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 36 8 ]
+        %tmp.129 = lgetv %menu.1;
+        symbol [ menu %tmp.129 36 8 12 ];
+        symbol [ addItem %tmp.130 36 13 20 ];
+        %tmp.130 = getv function %tmp.129 :addItem;
+        symbol [ WatchUi %tmp.133 36 25 32 ];
+        %tmp.133 = getm $.Toybox.WatchUi;
+        symbol [ ToggleMenuItem %tmp.134 36 33 47 ];
+        %tmp.134 = getv function ? %tmp.133 :ToggleMenuItem;
+        %tmp.135 = "Show Settings Button";
+        %tmp.136 = null;
+        %tmp.137 = "ShowSettingsButton";
+        %tmp.138 = lgetv %val.2;
+        symbol [ val %tmp.138 36 100 103 ];
+        %tmp.139 = null;
+        %tmp.131 = newc %tmp.134 (%tmp.135, %tmp.136, %tmp.137, %tmp.138, %tmp.139);
+        invoke %tmp.129 %tmp.130(%tmp.131);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 38 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_38_8_49_8_if_stmt:
+        symbol [ Application %tmp.141 38 11 22 ];
+        %tmp.141 = getv ? :Application;
+        symbol [ Properties %tmp.142 38 23 33 ];
+        %tmp.142 = getv %tmp.141 :Properties;
+        symbol [ getValue %tmp.143 38 34 42 ];
+        %tmp.143 = getv function %tmp.142 :getValue;
+        %tmp.144 = "SaveRecords";
+        %tmp.145 = invoke %tmp.142 %tmp.143(%tmp.144);
+        %tmp.146 = null;
+        %tmp.147 = ne %tmp.145 %tmp.146;
+        bf %tmp.147 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_38_8_49_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_38_8_49_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_39_8_49_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 40 12 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_39_8_49_8_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_39_8_49_8_stop" ]
+        %records.3 = local;
+        symbol [ records %records.3 40 16 23 ];
+        symbol [ Application %tmp.149 40 26 37 ];
+        %tmp.149 = getv ? :Application;
+        symbol [ Properties %tmp.150 40 38 48 ];
+        %tmp.150 = getv %tmp.149 :Properties;
+        symbol [ getValue %tmp.151 40 49 57 ];
+        %tmp.151 = getv function %tmp.150 :getValue;
+        %tmp.152 = "SaveRecords";
+        %tmp.153 = invoke %tmp.150 %tmp.151(%tmp.152);
+        %tmp.154 = as %tmp.153 Array<Array<Number>>;
+        symbol [ Array %tmp.154 40 76 81 ];
+        symbol [ Array %tmp.154 40 82 87 ];
+        symbol [ Number %tmp.154 40 88 94 ];
+        lputv %records.3 %tmp.154;
+        symbol [ records %records.3 40 16 23 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 42 12 ]
+        for @_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_test @_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_incr @_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_init:
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_begin" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_end" ]
+        %i.4 = local;
+        symbol [ i %i.4 42 20 21 ];
+        %tmp.155 = 0;
+        lputv %i.4 %tmp.155;
+        symbol [ i %i.4 42 20 21 ];
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_test:
+        %tmp.156 = lgetv %i.4;
+        symbol [ i %tmp.156 42 27 28 ];
+        %tmp.157 = lgetv %records.3;
+        symbol [ records %tmp.157 42 31 38 ];
+        symbol [ size %tmp.158 42 39 43 ];
+        %tmp.158 = getv function %tmp.157 :size;
+        %tmp.159 = invoke %tmp.157 %tmp.158();
+        %tmp.160 = lt %tmp.156 %tmp.159;
+        bf %tmp.160 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_begin:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_43_12_48_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 44 16 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_stmt:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_19_44_150_begin:
+        %tmp.161 = lgetv %records.3;
+        symbol [ records %tmp.161 44 20 27 ];
+        %tmp.162 = lgetv %i.4;
+        symbol [ i %tmp.162 44 28 29 ];
+        %tmp.163 = agetv %tmp.161 %tmp.162;
+        %tmp.164 = 0;
+        %tmp.165 = agetv %tmp.163 %tmp.164;
+        symbol [ Application %tmp.167 44 37 48 ];
+        %tmp.167 = getv ? :Application;
+        symbol [ Properties %tmp.168 44 49 59 ];
+        %tmp.168 = getv %tmp.167 :Properties;
+        symbol [ getValue %tmp.169 44 60 68 ];
+        %tmp.169 = getv function %tmp.168 :getValue;
+        %tmp.170 = "SizeField";
+        %tmp.171 = invoke %tmp.168 %tmp.169(%tmp.170);
+        %tmp.172 = eq %tmp.165 %tmp.171;
+        bf %tmp.172 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_86_44_150_true:
+        %tmp.173 = lgetv %records.3;
+        symbol [ records %tmp.173 44 87 94 ];
+        %tmp.174 = lgetv %i.4;
+        symbol [ i %tmp.174 44 95 96 ];
+        %tmp.175 = agetv %tmp.173 %tmp.174;
+        %tmp.176 = 1;
+        %tmp.177 = agetv %tmp.175 %tmp.176;
+        symbol [ Application %tmp.179 44 104 115 ];
+        %tmp.179 = getv ? :Application;
+        symbol [ Properties %tmp.180 44 116 126 ];
+        %tmp.180 = getv %tmp.179 :Properties;
+        symbol [ getValue %tmp.181 44 127 135 ];
+        %tmp.181 = getv function %tmp.180 :getValue;
+        %tmp.182 = "NumberMines";
+        %tmp.183 = invoke %tmp.180 %tmp.181(%tmp.182);
+        %tmp.184 = eq %tmp.177 %tmp.183;
+        push %tmp.184;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_86_44_150_end:
+        %tmp.185 = phi [%tmp.172 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_19_44_150_begin] [%tmp.184 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_86_44_150_true] [%tmp.185 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_86_44_150_end];
+        bf %tmp.185 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_45_16_47_16_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 46 20 ]
+        %tmp.186 = lgetv %menu.1;
+        symbol [ menu %tmp.186 46 20 24 ];
+        symbol [ addItem %tmp.187 46 25 32 ];
+        %tmp.187 = getv function %tmp.186 :addItem;
+        symbol [ WatchUi %tmp.190 46 37 44 ];
+        %tmp.190 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.191 46 45 53 ];
+        %tmp.191 = getv function ? %tmp.190 :MenuItem;
+        %tmp.192 = "Record: ";
+        %tmp.193 = lgetv %records.3;
+        symbol [ records %tmp.193 46 65 72 ];
+        %tmp.194 = lgetv %i.4;
+        symbol [ i %tmp.194 46 73 74 ];
+        %tmp.195 = agetv %tmp.193 %tmp.194;
+        %tmp.196 = 0;
+        %tmp.197 = agetv %tmp.195 %tmp.196;
+        %tmp.198 = add %tmp.192 %tmp.197;
+        %tmp.199 = "x";
+        %tmp.200 = add %tmp.198 %tmp.199;
+        %tmp.201 = lgetv %records.3;
+        symbol [ records %tmp.201 46 83 90 ];
+        %tmp.202 = lgetv %i.4;
+        symbol [ i %tmp.202 46 91 92 ];
+        %tmp.203 = agetv %tmp.201 %tmp.202;
+        %tmp.204 = 0;
+        %tmp.205 = agetv %tmp.203 %tmp.204;
+        %tmp.206 = add %tmp.200 %tmp.205;
+        %tmp.207 = ", ";
+        %tmp.208 = add %tmp.206 %tmp.207;
+        %tmp.209 = lgetv %records.3;
+        symbol [ records %tmp.209 46 102 109 ];
+        %tmp.210 = lgetv %i.4;
+        symbol [ i %tmp.210 46 110 111 ];
+        %tmp.211 = agetv %tmp.209 %tmp.210;
+        %tmp.212 = 1;
+        %tmp.213 = agetv %tmp.211 %tmp.212;
+        %tmp.214 = add %tmp.208 %tmp.213;
+        %tmp.215 = " Mines";
+        %tmp.216 = add %tmp.214 %tmp.215;
+        %tmp.217 = lgetv %records.3;
+        symbol [ records %tmp.217 46 126 133 ];
+        %tmp.218 = lgetv %i.4;
+        symbol [ i %tmp.218 46 134 135 ];
+        %tmp.219 = agetv %tmp.217 %tmp.218;
+        %tmp.220 = 2;
+        %tmp.221 = agetv %tmp.219 %tmp.220;
+        %tmp.222 = "s";
+        %tmp.223 = add %tmp.221 %tmp.222;
+        %tmp.224 = "Records";
+        %tmp.225 = null;
+        %tmp.188 = newc %tmp.191 (%tmp.216, %tmp.223, %tmp.224, %tmp.225);
+        invoke %tmp.186 %tmp.187(%tmp.188);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_45_16_47_16_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_44_16_47_16_if_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_43_12_48_12_stop:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_incr:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 42 ]
+        %tmp.228 = lgetv %i.4;
+        symbol [ i %tmp.228 42 47 48 ];
+        %tmp.229 = add %tmp.228 1;
+        lputv %i.4 %tmp.229;
+        symbol [ i %i.4 42 47 48 ];
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_test;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_42_12_48_12_for_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_39_8_49_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_38_8_49_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_38_8_49_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 56 8 ]
+        %tmp.230 = lgetv %menu.1;
+        symbol [ menu %tmp.230 56 8 12 ];
+        symbol [ addItem %tmp.231 56 13 20 ];
+        %tmp.231 = getv function %tmp.230 :addItem;
+        symbol [ WatchUi %tmp.234 56 25 32 ];
+        %tmp.234 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.235 56 33 41 ];
+        %tmp.235 = getv function ? %tmp.234 :MenuItem;
+        %tmp.236 = "Exit";
+        %tmp.237 = null;
+        %tmp.238 = "Exit";
+        %tmp.239 = null;
+        %tmp.232 = newc %tmp.235 (%tmp.236, %tmp.237, %tmp.238, %tmp.239);
+        invoke %tmp.230 %tmp.231(%tmp.232);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 58 8 ]
+        symbol [ WatchUi %tmp.240 58 8 15 ];
+        %tmp.240 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.241 58 16 24 ];
+        %tmp.241 = getv function %tmp.240 :pushView;
+        %tmp.242 = lgetv %menu.1;
+        symbol [ menu %tmp.242 58 25 29 ];
+        symbol [ $ %tmp.246 58 35 36 ];
+        %tmp.246 = getm $;
+        symbol [ MinesMenuDelegate %tmp.247 58 37 54 ];
+        %tmp.247 = getv %tmp.246 :MinesMenuDelegate;
+        %tmp.243 = newc %tmp.247 ();
+        symbol [ WatchUi %tmp.248 58 58 65 ];
+        %tmp.248 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_UP %tmp.249 58 66 74 ];
+        %tmp.249 = getv %tmp.248 :SLIDE_UP;
+        invoke %tmp.240 %tmp.241(%tmp.242, %tmp.243, %tmp.249);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 60 8 ]
+        %tmp.250 = true;
+        ret %tmp.250;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_15_4_61_4_stop:
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 63; @symbol_functiondef = [onKey,63,13,18]; @symbol_param<0> = [keyEvent,63,19,27]; ]
+    function onKey(keyEvent) {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_64_4_137_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 69 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_stmt:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_11_69_58_begin:
+        %tmp.1 = lgetv %keyEvent;
+        symbol [ keyEvent %tmp.1 69 11 19 ];
+        symbol [ getKey %tmp.2 69 20 26 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 4;
+        %tmp.5 = eq %tmp.3 %tmp.4;
+        bt %tmp.5 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_true;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_37_69_58_false:
+        %tmp.6 = lgetv %keyEvent;
+        symbol [ keyEvent %tmp.6 69 37 45 ];
+        symbol [ getKey %tmp.7 69 46 52 ];
+        %tmp.7 = getv function %tmp.6 :getKey;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        %tmp.9 = 19;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        push %tmp.10;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_37_69_58_end:
+        %tmp.11 = phi [%tmp.5 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_11_69_58_begin] [%tmp.10 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_37_69_58_false] [%tmp.11 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_37_69_58_end];
+        bf %tmp.11 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_70_8_89_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 71 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_stmt:
+        %tmp.12 = self;
+        symbol [ getApp %tmp.13 71 15 21 ];
+        %tmp.13 = getv function %tmp.12 :getApp;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        symbol [ engine %tmp.15 71 24 30 ];
+        %tmp.15 = getv %tmp.14 :engine;
+        symbol [ getStatus %tmp.16 71 31 40 ];
+        %tmp.16 = getv function %tmp.15 :getStatus;
+        %tmp.17 = invoke %tmp.15 %tmp.16();
+        symbol [ STATUS_ACTIVE %tmp.19 71 46 59 ];
+        %tmp.19 = getv ? :STATUS_ACTIVE;
+        %tmp.20 = eq %tmp.17 %tmp.19;
+        bf %tmp.20 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_false;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_72_12_78_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 74 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_72_12_78_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_72_12_78_12_stop" ]
+        %cursor_pos.1 = local;
+        symbol [ cursor_pos %cursor_pos.1 74 20 30 ];
+        %tmp.21 = self;
+        symbol [ getApp %tmp.22 74 33 39 ];
+        %tmp.22 = getv function %tmp.21 :getApp;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        symbol [ engine %tmp.24 74 42 48 ];
+        %tmp.24 = getv %tmp.23 :engine;
+        symbol [ getCursor %tmp.25 74 49 58 ];
+        %tmp.25 = getv function %tmp.24 :getCursor;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        lputv %cursor_pos.1 %tmp.26;
+        symbol [ cursor_pos %cursor_pos.1 74 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 75 16 ]
+        %tmp.27 = self;
+        symbol [ getApp %tmp.28 75 16 22 ];
+        %tmp.28 = getv function %tmp.27 :getApp;
+        %tmp.29 = invoke %tmp.27 %tmp.28();
+        symbol [ engine %tmp.30 75 25 31 ];
+        %tmp.30 = getv %tmp.29 :engine;
+        symbol [ discoverCell %tmp.31 75 32 44 ];
+        %tmp.31 = getv function %tmp.30 :discoverCell;
+        %tmp.32 = lgetv %cursor_pos.1;
+        symbol [ cursor_pos %tmp.32 75 45 55 ];
+        %tmp.33 = 0;
+        %tmp.34 = agetv %tmp.32 %tmp.33;
+        %tmp.35 = lgetv %cursor_pos.1;
+        symbol [ cursor_pos %tmp.35 75 60 70 ];
+        %tmp.36 = 1;
+        %tmp.37 = agetv %tmp.35 %tmp.36;
+        invoke %tmp.30 %tmp.31(%tmp.34, %tmp.37);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 77 16 ]
+        symbol [ WatchUi %tmp.38 77 16 23 ];
+        %tmp.38 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.39 77 24 37 ];
+        %tmp.39 = getv function %tmp.38 :requestUpdate;
+        invoke %tmp.38 %tmp.39();
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_72_12_78_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_false:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 80 17 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_stmt:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_21_80_111_begin:
+        %tmp.40 = self;
+        symbol [ getApp %tmp.41 80 22 28 ];
+        %tmp.41 = getv function %tmp.40 :getApp;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        symbol [ engine %tmp.43 80 31 37 ];
+        %tmp.43 = getv %tmp.42 :engine;
+        symbol [ getStatus %tmp.44 80 38 47 ];
+        %tmp.44 = getv function %tmp.43 :getStatus;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        symbol [ STATUS_WON %tmp.47 80 53 63 ];
+        %tmp.47 = getv ? :STATUS_WON;
+        %tmp.48 = eq %tmp.45 %tmp.47;
+        bt %tmp.48 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_true;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_68_80_111_false:
+        %tmp.49 = self;
+        symbol [ getApp %tmp.50 80 69 75 ];
+        %tmp.50 = getv function %tmp.49 :getApp;
+        %tmp.51 = invoke %tmp.49 %tmp.50();
+        symbol [ engine %tmp.52 80 78 84 ];
+        %tmp.52 = getv %tmp.51 :engine;
+        symbol [ getStatus %tmp.53 80 85 94 ];
+        %tmp.53 = getv function %tmp.52 :getStatus;
+        %tmp.54 = invoke %tmp.52 %tmp.53();
+        symbol [ STATUS_LOST %tmp.56 80 100 111 ];
+        %tmp.56 = getv ? :STATUS_LOST;
+        %tmp.57 = eq %tmp.54 %tmp.56;
+        push %tmp.57;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_68_80_111_end:
+        %tmp.58 = phi [%tmp.48 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_21_80_111_begin] [%tmp.57 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_68_80_111_false] [%tmp.58 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_68_80_111_end];
+        bf %tmp.58 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_81_12_87_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 82 16 ]
+        %tmp.59 = self;
+        symbol [ getApp %tmp.60 82 16 22 ];
+        %tmp.60 = getv function %tmp.59 :getApp;
+        %tmp.61 = invoke %tmp.59 %tmp.60();
+        symbol [ engine %tmp.62 82 25 31 ];
+        %tmp.62 = getv %tmp.61 :engine;
+        symbol [ stop %tmp.63 82 32 36 ];
+        %tmp.63 = getv function %tmp.62 :stop;
+        invoke %tmp.62 %tmp.63();
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 83 16 ]
+        symbol [ getApp %tmp.64 83 16 22 ];
+        %tmp.64 = getv function self :getApp;
+        %tmp.65 = invoke self %tmp.64();
+        %tmp.66 = null;
+        symbol [ engine ? 83 25 31 ];
+        putv %tmp.65 :engine %tmp.66;
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 84 16 ]
+        symbol [ getApp %tmp.67 84 16 22 ];
+        %tmp.67 = getv function self :getApp;
+        %tmp.68 = invoke self %tmp.67();
+        symbol [ MinesEngine %tmp.72 84 38 49 ];
+        %tmp.72 = getv ? :MinesEngine;
+        %tmp.73 = self;
+        symbol [ getApp %tmp.74 84 50 56 ];
+        %tmp.74 = getv function %tmp.73 :getApp;
+        %tmp.75 = invoke %tmp.73 %tmp.74();
+        symbol [ n_cells %tmp.76 84 59 66 ];
+        %tmp.76 = getv %tmp.75 :n_cells;
+        %tmp.77 = self;
+        symbol [ getApp %tmp.78 84 67 73 ];
+        %tmp.78 = getv function %tmp.77 :getApp;
+        %tmp.79 = invoke %tmp.77 %tmp.78();
+        symbol [ n_mines %tmp.80 84 76 83 ];
+        %tmp.80 = getv %tmp.79 :n_mines;
+        %tmp.69 = newc %tmp.72 (%tmp.76, %tmp.80);
+        symbol [ engine ? 84 25 31 ];
+        putv %tmp.68 :engine %tmp.69;
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 86 16 ]
+        symbol [ WatchUi %tmp.81 86 16 23 ];
+        %tmp.81 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.82 86 24 37 ];
+        %tmp.82 = getv function %tmp.81 :requestUpdate;
+        invoke %tmp.81 %tmp.82();
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_81_12_87_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_80_17_87_12_if_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_71_12_87_12_if_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_70_8_89_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_69_8_89_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 91 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_91_8_103_8_if_stmt:
+        %tmp.83 = lgetv %keyEvent;
+        symbol [ keyEvent %tmp.83 91 11 19 ];
+        symbol [ getKey %tmp.84 91 20 26 ];
+        %tmp.84 = getv function %tmp.83 :getKey;
+        %tmp.85 = invoke %tmp.83 %tmp.84();
+        symbol [ KEY_DOWN %tmp.87 91 32 40 ];
+        %tmp.87 = getv ? :KEY_DOWN;
+        %tmp.88 = eq %tmp.85 %tmp.87;
+        bf %tmp.88 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_91_8_103_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_91_8_103_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_92_8_103_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 93 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_93_12_101_12_if_stmt:
+        %tmp.89 = self;
+        symbol [ getApp %tmp.90 93 15 21 ];
+        %tmp.90 = getv function %tmp.89 :getApp;
+        %tmp.91 = invoke %tmp.89 %tmp.90();
+        symbol [ engine %tmp.92 93 24 30 ];
+        %tmp.92 = getv %tmp.91 :engine;
+        symbol [ getStatus %tmp.93 93 31 40 ];
+        %tmp.93 = getv function %tmp.92 :getStatus;
+        %tmp.94 = invoke %tmp.92 %tmp.93();
+        symbol [ STATUS_ACTIVE %tmp.96 93 46 59 ];
+        %tmp.96 = getv ? :STATUS_ACTIVE;
+        %tmp.97 = eq %tmp.94 %tmp.96;
+        bf %tmp.97 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_93_12_101_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_93_12_101_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_94_12_101_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 96 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_94_12_101_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_94_12_101_12_stop" ]
+        %cursor_pos.2 = local;
+        symbol [ cursor_pos %cursor_pos.2 96 20 30 ];
+        %tmp.98 = self;
+        symbol [ getApp %tmp.99 96 33 39 ];
+        %tmp.99 = getv function %tmp.98 :getApp;
+        %tmp.100 = invoke %tmp.98 %tmp.99();
+        symbol [ engine %tmp.101 96 42 48 ];
+        %tmp.101 = getv %tmp.100 :engine;
+        symbol [ getCursor %tmp.102 96 49 58 ];
+        %tmp.102 = getv function %tmp.101 :getCursor;
+        %tmp.103 = invoke %tmp.101 %tmp.102();
+        lputv %cursor_pos.2 %tmp.103;
+        symbol [ cursor_pos %cursor_pos.2 96 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 98 16 ]
+        %tmp.104 = self;
+        symbol [ getApp %tmp.105 98 16 22 ];
+        %tmp.105 = getv function %tmp.104 :getApp;
+        %tmp.106 = invoke %tmp.104 %tmp.105();
+        symbol [ engine %tmp.107 98 25 31 ];
+        %tmp.107 = getv %tmp.106 :engine;
+        symbol [ setFlag %tmp.108 98 32 39 ];
+        %tmp.108 = getv function %tmp.107 :setFlag;
+        %tmp.109 = lgetv %cursor_pos.2;
+        symbol [ cursor_pos %tmp.109 98 40 50 ];
+        %tmp.110 = 0;
+        %tmp.111 = agetv %tmp.109 %tmp.110;
+        %tmp.112 = lgetv %cursor_pos.2;
+        symbol [ cursor_pos %tmp.112 98 55 65 ];
+        %tmp.113 = 1;
+        %tmp.114 = agetv %tmp.112 %tmp.113;
+        invoke %tmp.107 %tmp.108(%tmp.111, %tmp.114);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 100 16 ]
+        symbol [ WatchUi %tmp.115 100 16 23 ];
+        %tmp.115 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.116 100 24 37 ];
+        %tmp.116 = getv function %tmp.115 :requestUpdate;
+        invoke %tmp.115 %tmp.116();
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_94_12_101_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_93_12_101_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_93_12_101_12_if_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_92_8_103_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_91_8_103_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_91_8_103_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 105 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_105_8_110_8_if_stmt:
+        %tmp.117 = lgetv %keyEvent;
+        symbol [ keyEvent %tmp.117 105 11 19 ];
+        symbol [ getKey %tmp.118 105 20 26 ];
+        %tmp.118 = getv function %tmp.117 :getKey;
+        %tmp.119 = invoke %tmp.117 %tmp.118();
+        symbol [ KEY_ESC %tmp.121 105 32 39 ];
+        %tmp.121 = getv ? :KEY_ESC;
+        %tmp.122 = eq %tmp.119 %tmp.121;
+        bf %tmp.122 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_105_8_110_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_105_8_110_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_106_8_110_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 107 12 ]
+        symbol [ WatchUi %tmp.123 107 12 19 ];
+        %tmp.123 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.124 107 20 27 ];
+        %tmp.124 = getv function %tmp.123 :popView;
+        symbol [ WatchUi %tmp.125 107 28 35 ];
+        %tmp.125 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.126 107 36 47 ];
+        %tmp.126 = getv %tmp.125 :SLIDE_RIGHT;
+        invoke %tmp.123 %tmp.124(%tmp.126);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_106_8_110_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_105_8_110_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_105_8_110_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 136 8 ]
+        %tmp.127 = true;
+        ret %tmp.127;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_64_4_137_4_stop:
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 151; @symbol_functiondef = [onSwipe,151,13,20]; @symbol_param<0> = [swipeEvent,151,21,31]; ]
+    function onSwipe(swipeEvent) {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_152_4_188_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 155 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_152_4_188_4_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_152_4_188_4_stop" ]
+        %size.1 = local;
+        symbol [ size %size.1 155 12 16 ];
+        %tmp.1 = self;
+        symbol [ getApp %tmp.2 155 19 25 ];
+        %tmp.2 = getv function %tmp.1 :getApp;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ engine %tmp.4 155 28 34 ];
+        %tmp.4 = getv %tmp.3 :engine;
+        symbol [ getFieldSize %tmp.5 155 35 47 ];
+        %tmp.5 = getv function %tmp.4 :getFieldSize;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %size.1 %tmp.6;
+        symbol [ size %size.1 155 12 16 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 157 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_157_8_183_8_if_stmt:
+        %tmp.7 = self;
+        symbol [ getApp %tmp.8 157 11 17 ];
+        %tmp.8 = getv function %tmp.7 :getApp;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        symbol [ engine %tmp.10 157 20 26 ];
+        %tmp.10 = getv %tmp.9 :engine;
+        symbol [ getStatus %tmp.11 157 27 36 ];
+        %tmp.11 = getv function %tmp.10 :getStatus;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ STATUS_ACTIVE %tmp.14 157 42 55 ];
+        %tmp.14 = getv ? :STATUS_ACTIVE;
+        %tmp.15 = eq %tmp.12 %tmp.14;
+        bf %tmp.15 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_157_8_183_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_157_8_183_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_158_8_183_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 159 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_159_12_164_12_if_stmt:
+        %tmp.16 = lgetv %swipeEvent;
+        symbol [ swipeEvent %tmp.16 159 15 25 ];
+        symbol [ getDirection %tmp.17 159 26 38 ];
+        %tmp.17 = getv function %tmp.16 :getDirection;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        symbol [ SWIPE_DOWN %tmp.20 159 44 54 ];
+        %tmp.20 = getv ? :SWIPE_DOWN;
+        %tmp.21 = eq %tmp.18 %tmp.20;
+        bf %tmp.21 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_159_12_164_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_159_12_164_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_160_12_164_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 161 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_160_12_164_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_160_12_164_12_stop" ]
+        %cursor_pos.2 = local;
+        symbol [ cursor_pos %cursor_pos.2 161 20 30 ];
+        %tmp.22 = self;
+        symbol [ getApp %tmp.23 161 33 39 ];
+        %tmp.23 = getv function %tmp.22 :getApp;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        symbol [ engine %tmp.25 161 42 48 ];
+        %tmp.25 = getv %tmp.24 :engine;
+        symbol [ getCursor %tmp.26 161 49 58 ];
+        %tmp.26 = getv function %tmp.25 :getCursor;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        lputv %cursor_pos.2 %tmp.27;
+        symbol [ cursor_pos %cursor_pos.2 161 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 163 16 ]
+        %tmp.28 = self;
+        symbol [ getApp %tmp.29 163 16 22 ];
+        %tmp.29 = getv function %tmp.28 :getApp;
+        %tmp.30 = invoke %tmp.28 %tmp.29();
+        symbol [ engine %tmp.31 163 25 31 ];
+        %tmp.31 = getv %tmp.30 :engine;
+        symbol [ setCursor %tmp.32 163 32 41 ];
+        %tmp.32 = getv function %tmp.31 :setCursor;
+        %tmp.33 = lgetv %cursor_pos.2;
+        symbol [ cursor_pos %tmp.33 163 42 52 ];
+        %tmp.34 = 0;
+        %tmp.35 = agetv %tmp.33 %tmp.34;
+        %tmp.36 = lgetv %cursor_pos.2;
+        symbol [ cursor_pos %tmp.36 163 58 68 ];
+        %tmp.37 = 1;
+        %tmp.38 = agetv %tmp.36 %tmp.37;
+        %tmp.39 = 1;
+        %tmp.40 = add %tmp.38 %tmp.39;
+        %tmp.41 = lgetv %size.1;
+        symbol [ size %tmp.41 163 79 83 ];
+        %tmp.42 = mod %tmp.40 %tmp.41;
+        invoke %tmp.31 %tmp.32(%tmp.35, %tmp.42);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_160_12_164_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_159_12_164_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_159_12_164_12_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 166 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_166_12_170_12_if_stmt:
+        %tmp.43 = lgetv %swipeEvent;
+        symbol [ swipeEvent %tmp.43 166 15 25 ];
+        symbol [ getDirection %tmp.44 166 26 38 ];
+        %tmp.44 = getv function %tmp.43 :getDirection;
+        %tmp.45 = invoke %tmp.43 %tmp.44();
+        symbol [ SWIPE_UP %tmp.47 166 44 52 ];
+        %tmp.47 = getv ? :SWIPE_UP;
+        %tmp.48 = eq %tmp.45 %tmp.47;
+        bf %tmp.48 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_166_12_170_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_166_12_170_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_167_12_170_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 168 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_167_12_170_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_167_12_170_12_stop" ]
+        %cursor_pos.3 = local;
+        symbol [ cursor_pos %cursor_pos.3 168 20 30 ];
+        %tmp.49 = self;
+        symbol [ getApp %tmp.50 168 33 39 ];
+        %tmp.50 = getv function %tmp.49 :getApp;
+        %tmp.51 = invoke %tmp.49 %tmp.50();
+        symbol [ engine %tmp.52 168 42 48 ];
+        %tmp.52 = getv %tmp.51 :engine;
+        symbol [ getCursor %tmp.53 168 49 58 ];
+        %tmp.53 = getv function %tmp.52 :getCursor;
+        %tmp.54 = invoke %tmp.52 %tmp.53();
+        lputv %cursor_pos.3 %tmp.54;
+        symbol [ cursor_pos %cursor_pos.3 168 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 169 16 ]
+        %tmp.55 = self;
+        symbol [ getApp %tmp.56 169 16 22 ];
+        %tmp.56 = getv function %tmp.55 :getApp;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        symbol [ engine %tmp.58 169 25 31 ];
+        %tmp.58 = getv %tmp.57 :engine;
+        symbol [ setCursor %tmp.59 169 32 41 ];
+        %tmp.59 = getv function %tmp.58 :setCursor;
+        %tmp.60 = lgetv %cursor_pos.3;
+        symbol [ cursor_pos %tmp.60 169 42 52 ];
+        %tmp.61 = 0;
+        %tmp.62 = agetv %tmp.60 %tmp.61;
+        %tmp.63 = lgetv %size.1;
+        symbol [ size %tmp.63 169 58 62 ];
+        %tmp.64 = lgetv %cursor_pos.3;
+        symbol [ cursor_pos %tmp.64 169 65 75 ];
+        %tmp.65 = 1;
+        %tmp.66 = agetv %tmp.64 %tmp.65;
+        %tmp.67 = add %tmp.63 %tmp.66;
+        %tmp.68 = 1;
+        %tmp.69 = sub %tmp.67 %tmp.68;
+        %tmp.70 = lgetv %size.1;
+        symbol [ size %tmp.70 169 86 90 ];
+        %tmp.71 = mod %tmp.69 %tmp.70;
+        invoke %tmp.58 %tmp.59(%tmp.62, %tmp.71);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_167_12_170_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_166_12_170_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_166_12_170_12_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 172 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_172_12_176_12_if_stmt:
+        %tmp.72 = lgetv %swipeEvent;
+        symbol [ swipeEvent %tmp.72 172 15 25 ];
+        symbol [ getDirection %tmp.73 172 26 38 ];
+        %tmp.73 = getv function %tmp.72 :getDirection;
+        %tmp.74 = invoke %tmp.72 %tmp.73();
+        symbol [ SWIPE_LEFT %tmp.76 172 44 54 ];
+        %tmp.76 = getv ? :SWIPE_LEFT;
+        %tmp.77 = eq %tmp.74 %tmp.76;
+        bf %tmp.77 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_172_12_176_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_172_12_176_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_173_12_176_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 174 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_173_12_176_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_173_12_176_12_stop" ]
+        %cursor_pos.4 = local;
+        symbol [ cursor_pos %cursor_pos.4 174 20 30 ];
+        %tmp.78 = self;
+        symbol [ getApp %tmp.79 174 33 39 ];
+        %tmp.79 = getv function %tmp.78 :getApp;
+        %tmp.80 = invoke %tmp.78 %tmp.79();
+        symbol [ engine %tmp.81 174 42 48 ];
+        %tmp.81 = getv %tmp.80 :engine;
+        symbol [ getCursor %tmp.82 174 49 58 ];
+        %tmp.82 = getv function %tmp.81 :getCursor;
+        %tmp.83 = invoke %tmp.81 %tmp.82();
+        lputv %cursor_pos.4 %tmp.83;
+        symbol [ cursor_pos %cursor_pos.4 174 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 175 16 ]
+        %tmp.84 = self;
+        symbol [ getApp %tmp.85 175 16 22 ];
+        %tmp.85 = getv function %tmp.84 :getApp;
+        %tmp.86 = invoke %tmp.84 %tmp.85();
+        symbol [ engine %tmp.87 175 25 31 ];
+        %tmp.87 = getv %tmp.86 :engine;
+        symbol [ setCursor %tmp.88 175 32 41 ];
+        %tmp.88 = getv function %tmp.87 :setCursor;
+        %tmp.89 = lgetv %size.1;
+        symbol [ size %tmp.89 175 43 47 ];
+        %tmp.90 = lgetv %cursor_pos.4;
+        symbol [ cursor_pos %tmp.90 175 50 60 ];
+        %tmp.91 = 0;
+        %tmp.92 = agetv %tmp.90 %tmp.91;
+        %tmp.93 = add %tmp.89 %tmp.92;
+        %tmp.94 = 1;
+        %tmp.95 = sub %tmp.93 %tmp.94;
+        %tmp.96 = lgetv %size.1;
+        symbol [ size %tmp.96 175 71 75 ];
+        %tmp.97 = mod %tmp.95 %tmp.96;
+        %tmp.98 = lgetv %cursor_pos.4;
+        symbol [ cursor_pos %tmp.98 175 77 87 ];
+        %tmp.99 = 1;
+        %tmp.100 = agetv %tmp.98 %tmp.99;
+        invoke %tmp.87 %tmp.88(%tmp.97, %tmp.100);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_173_12_176_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_172_12_176_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_172_12_176_12_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 178 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_178_12_182_12_if_stmt:
+        %tmp.101 = lgetv %swipeEvent;
+        symbol [ swipeEvent %tmp.101 178 15 25 ];
+        symbol [ getDirection %tmp.102 178 26 38 ];
+        %tmp.102 = getv function %tmp.101 :getDirection;
+        %tmp.103 = invoke %tmp.101 %tmp.102();
+        symbol [ SWIPE_RIGHT %tmp.105 178 44 55 ];
+        %tmp.105 = getv ? :SWIPE_RIGHT;
+        %tmp.106 = eq %tmp.103 %tmp.105;
+        bf %tmp.106 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_178_12_182_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_178_12_182_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_179_12_182_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 180 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_179_12_182_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_179_12_182_12_stop" ]
+        %cursor_pos.5 = local;
+        symbol [ cursor_pos %cursor_pos.5 180 20 30 ];
+        %tmp.107 = self;
+        symbol [ getApp %tmp.108 180 33 39 ];
+        %tmp.108 = getv function %tmp.107 :getApp;
+        %tmp.109 = invoke %tmp.107 %tmp.108();
+        symbol [ engine %tmp.110 180 42 48 ];
+        %tmp.110 = getv %tmp.109 :engine;
+        symbol [ getCursor %tmp.111 180 49 58 ];
+        %tmp.111 = getv function %tmp.110 :getCursor;
+        %tmp.112 = invoke %tmp.110 %tmp.111();
+        lputv %cursor_pos.5 %tmp.112;
+        symbol [ cursor_pos %cursor_pos.5 180 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 181 16 ]
+        %tmp.113 = self;
+        symbol [ getApp %tmp.114 181 16 22 ];
+        %tmp.114 = getv function %tmp.113 :getApp;
+        %tmp.115 = invoke %tmp.113 %tmp.114();
+        symbol [ engine %tmp.116 181 25 31 ];
+        %tmp.116 = getv %tmp.115 :engine;
+        symbol [ setCursor %tmp.117 181 32 41 ];
+        %tmp.117 = getv function %tmp.116 :setCursor;
+        %tmp.118 = lgetv %cursor_pos.5;
+        symbol [ cursor_pos %tmp.118 181 43 53 ];
+        %tmp.119 = 0;
+        %tmp.120 = agetv %tmp.118 %tmp.119;
+        %tmp.121 = 1;
+        %tmp.122 = add %tmp.120 %tmp.121;
+        %tmp.123 = lgetv %size.1;
+        symbol [ size %tmp.123 181 64 68 ];
+        %tmp.124 = mod %tmp.122 %tmp.123;
+        %tmp.125 = lgetv %cursor_pos.5;
+        symbol [ cursor_pos %tmp.125 181 70 80 ];
+        %tmp.126 = 1;
+        %tmp.127 = agetv %tmp.125 %tmp.126;
+        invoke %tmp.116 %tmp.117(%tmp.124, %tmp.127);
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_179_12_182_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_178_12_182_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_178_12_182_12_if_end:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_158_8_183_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_157_8_183_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_157_8_183_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 184 8 ]
+        symbol [ WatchUi %tmp.128 184 8 15 ];
+        %tmp.128 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.129 184 16 29 ];
+        %tmp.129 = getv function %tmp.128 :requestUpdate;
+        invoke %tmp.128 %tmp.129();
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 187 8 ]
+        %tmp.130 = true;
+        ret %tmp.130;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_152_4_188_4_stop:
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 190; @symbol_functiondef = [onTap,190,13,18]; @symbol_param<0> = [clickEvent,190,19,29]; ]
+    function onTap(clickEvent) {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 193 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_stop" ]
+        %x.1 = local;
+        symbol [ x %x.1 193 12 13 ];
+        %tmp.1 = lgetv %clickEvent;
+        symbol [ clickEvent %tmp.1 193 16 26 ];
+        symbol [ getCoordinates %tmp.2 193 27 41 ];
+        %tmp.2 = getv function %tmp.1 :getCoordinates;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 0;
+        %tmp.5 = agetv %tmp.3 %tmp.4;
+        lputv %x.1 %tmp.5;
+        symbol [ x %x.1 193 12 13 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 194 8 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_stop" ]
+        %y.2 = local;
+        symbol [ y %y.2 194 12 13 ];
+        %tmp.6 = lgetv %clickEvent;
+        symbol [ clickEvent %tmp.6 194 16 26 ];
+        symbol [ getCoordinates %tmp.7 194 27 41 ];
+        %tmp.7 = getv function %tmp.6 :getCoordinates;
+        %tmp.8 = invoke %tmp.6 %tmp.7();
+        %tmp.9 = 1;
+        %tmp.10 = agetv %tmp.8 %tmp.9;
+        lputv %y.2 %tmp.10;
+        symbol [ y %y.2 194 12 13 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 198 8 ]
+        %tmp.11 = self;
+        symbol [ getApp %tmp.12 198 8 14 ];
+        %tmp.12 = getv function %tmp.11 :getApp;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        symbol [ view %tmp.14 198 17 21 ];
+        %tmp.14 = getv %tmp.13 :view;
+        symbol [ handleTap %tmp.15 198 22 31 ];
+        %tmp.15 = getv function %tmp.14 :handleTap;
+        %tmp.16 = lgetv %x.1;
+        symbol [ x %tmp.16 198 32 33 ];
+        %tmp.17 = lgetv %y.2;
+        symbol [ y %tmp.17 198 35 36 ];
+        invoke %tmp.14 %tmp.15(%tmp.16, %tmp.17);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 200 8 ]
+        %tmp.18 = true;
+        ret %tmp.18;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_191_4_201_4_stop:
+    }
+    [ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 203; @symbol_functiondef = [onHold,203,13,19]; @symbol_param<0> = [clickEvent,203,20,30]; ]
+    function onHold(clickEvent) {
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_204_4_221_4_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 205 8 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_205_8_218_8_if_stmt:
+        symbol [ Application %tmp.2 205 11 22 ];
+        %tmp.2 = getv ? :Application;
+        symbol [ Properties %tmp.3 205 23 33 ];
+        %tmp.3 = getv %tmp.2 :Properties;
+        symbol [ getValue %tmp.4 205 34 42 ];
+        %tmp.4 = getv function %tmp.3 :getValue;
+        %tmp.5 = "UseTouchHold";
+        %tmp.6 = invoke %tmp.3 %tmp.4(%tmp.5);
+        %tmp.7 = as %tmp.6 Boolean;
+        symbol [ Boolean %tmp.7 205 62 69 ];
+        %tmp.8 = true;
+        %tmp.9 = eq %tmp.7 %tmp.8;
+        bf %tmp.9 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_205_8_218_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_205_8_218_8_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_206_8_218_8_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 208 12 ]
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_208_12_215_12_if_stmt:
+        %tmp.10 = self;
+        symbol [ getApp %tmp.11 208 15 21 ];
+        %tmp.11 = getv function %tmp.10 :getApp;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        symbol [ engine %tmp.13 208 24 30 ];
+        %tmp.13 = getv %tmp.12 :engine;
+        symbol [ getStatus %tmp.14 208 31 40 ];
+        %tmp.14 = getv function %tmp.13 :getStatus;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        symbol [ STATUS_ACTIVE %tmp.17 208 46 59 ];
+        %tmp.17 = getv ? :STATUS_ACTIVE;
+        %tmp.18 = eq %tmp.15 %tmp.17;
+        bf %tmp.18 @_home_max_git_mines_connectiq_source_MinesDelegate_mc_208_12_215_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_208_12_215_12_if_true:
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_209_12_215_12_start:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 210 16 ]
+        [ "_home_max_git_mines_connectiq_source_MinesDelegate_mc_209_12_215_12_start" "_home_max_git_mines_connectiq_source_MinesDelegate_mc_209_12_215_12_stop" ]
+        %cursor_pos.1 = local;
+        symbol [ cursor_pos %cursor_pos.1 210 20 30 ];
+        %tmp.19 = self;
+        symbol [ getApp %tmp.20 210 33 39 ];
+        %tmp.20 = getv function %tmp.19 :getApp;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        symbol [ engine %tmp.22 210 42 48 ];
+        %tmp.22 = getv %tmp.21 :engine;
+        symbol [ getCursor %tmp.23 210 49 58 ];
+        %tmp.23 = getv function %tmp.22 :getCursor;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        lputv %cursor_pos.1 %tmp.24;
+        symbol [ cursor_pos %cursor_pos.1 210 20 30 ];
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 212 16 ]
+        %tmp.25 = self;
+        symbol [ getApp %tmp.26 212 16 22 ];
+        %tmp.26 = getv function %tmp.25 :getApp;
+        %tmp.27 = invoke %tmp.25 %tmp.26();
+        symbol [ engine %tmp.28 212 25 31 ];
+        %tmp.28 = getv %tmp.27 :engine;
+        symbol [ setFlag %tmp.29 212 32 39 ];
+        %tmp.29 = getv function %tmp.28 :setFlag;
+        %tmp.30 = lgetv %cursor_pos.1;
+        symbol [ cursor_pos %tmp.30 212 40 50 ];
+        %tmp.31 = 0;
+        %tmp.32 = agetv %tmp.30 %tmp.31;
+        %tmp.33 = lgetv %cursor_pos.1;
+        symbol [ cursor_pos %tmp.33 212 55 65 ];
+        %tmp.34 = 1;
+        %tmp.35 = agetv %tmp.33 %tmp.34;
+        invoke %tmp.28 %tmp.29(%tmp.32, %tmp.35);
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 214 16 ]
+        symbol [ WatchUi %tmp.36 214 16 23 ];
+        %tmp.36 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.37 214 24 37 ];
+        %tmp.37 = getv function %tmp.36 :requestUpdate;
+        invoke %tmp.36 %tmp.37();
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_209_12_215_12_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_208_12_215_12_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_208_12_215_12_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 217 12 ]
+        %tmp.38 = true;
+        ret %tmp.38;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_206_8_218_8_stop:
+        goto @_home_max_git_mines_connectiq_source_MinesDelegate_mc_205_8_218_8_if_end;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_205_8_218_8_if_end:
+[ "/home/max/git/mines-connectiq/source/MinesDelegate.mc" 220 8 ]
+        %tmp.39 = false;
+        ret %tmp.39;
+_home_max_git_mines_connectiq_source_MinesDelegate_mc_204_4_221_4_stop:
+    }
+}
+[ @file = "/home/max/git/mines-connectiq/source/MinesDelegate.mc"; @line = 1; ]
+<init> {
+}

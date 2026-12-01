@@ -62,11 +62,11 @@ class MinesDelegate extends WatchUi.BehaviorDelegate
 
     function onKey(keyEvent) 
     {
-        // System.println("key");         // e.g. KEY_MENU = 7
+        // System.println(keyEvent.getKey());         // e.g. KEY_MENU = 7
 
 
         //start/stop key
-        if(keyEvent.getKey() == 4)
+        if(keyEvent.getKey() == 4 || keyEvent.getKey() == 19)
         {
             if(getApp().engine.getStatus() == STATUS_ACTIVE)
             {

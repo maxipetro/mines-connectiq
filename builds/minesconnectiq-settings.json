@@ -1,0 +1,354 @@
+{
+  "settings" : [ {
+    "key" : "NumberMines",
+    "valueType" : "number",
+    "defaultValue" : 10,
+    "configTitle" : "$literal0$",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "$literal1$",
+      "value" : 0
+    }, {
+      "display" : "$literal2$",
+      "value" : 1
+    }, {
+      "display" : "$literal3$",
+      "value" : 2
+    }, {
+      "display" : "$literal4$",
+      "value" : 3
+    }, {
+      "display" : "$literal5$",
+      "value" : 4
+    }, {
+      "display" : "$literal6$",
+      "value" : 5
+    }, {
+      "display" : "$literal7$",
+      "value" : 6
+    }, {
+      "display" : "$literal8$",
+      "value" : 7
+    }, {
+      "display" : "$literal9$",
+      "value" : 8
+    }, {
+      "display" : "$literal10$",
+      "value" : 9
+    }, {
+      "display" : "$literal11$",
+      "value" : 10
+    }, {
+      "display" : "$literal12$",
+      "value" : 11
+    }, {
+      "display" : "$literal13$",
+      "value" : 12
+    }, {
+      "display" : "$literal14$",
+      "value" : 13
+    }, {
+      "display" : "$literal15$",
+      "value" : 14
+    }, {
+      "display" : "$literal16$",
+      "value" : 15
+    }, {
+      "display" : "$literal17$",
+      "value" : 16
+    }, {
+      "display" : "$literal18$",
+      "value" : 17
+    }, {
+      "display" : "$literal19$",
+      "value" : 18
+    }, {
+      "display" : "$literal20$",
+      "value" : 19
+    }, {
+      "display" : "$literal21$",
+      "value" : 20
+    }, {
+      "display" : "$literal22$",
+      "value" : 21
+    }, {
+      "display" : "$literal23$",
+      "value" : 22
+    }, {
+      "display" : "$literal24$",
+      "value" : 23
+    }, {
+      "display" : "$literal25$",
+      "value" : 24
+    }, {
+      "display" : "$literal26$",
+      "value" : 25
+    }, {
+      "display" : "$literal27$",
+      "value" : 26
+    }, {
+      "display" : "$literal28$",
+      "value" : 27
+    }, {
+      "display" : "$literal29$",
+      "value" : 28
+    }, {
+      "display" : "$literal30$",
+      "value" : 29
+    }, {
+      "display" : "$literal31$",
+      "value" : 30
+    }, {
+      "display" : "$literal32$",
+      "value" : 31
+    }, {
+      "display" : "$literal33$",
+      "value" : 32
+    }, {
+      "display" : "$literal34$",
+      "value" : 33
+    }, {
+      "display" : "$literal35$",
+      "value" : 34
+    }, {
+      "display" : "$literal36$",
+      "value" : 35
+    }, {
+      "display" : "$literal37$",
+      "value" : 36
+    }, {
+      "display" : "$literal38$",
+      "value" : 37
+    }, {
+      "display" : "$literal39$",
+      "value" : 38
+    }, {
+      "display" : "$literal40$",
+      "value" : 39
+    }, {
+      "display" : "$literal41$",
+      "value" : 40
+    }, {
+      "display" : "$literal42$",
+      "value" : 41
+    }, {
+      "display" : "$literal43$",
+      "value" : 42
+    }, {
+      "display" : "$literal44$",
+      "value" : 43
+    }, {
+      "display" : "$literal45$",
+      "value" : 44
+    }, {
+      "display" : "$literal46$",
+      "value" : 45
+    }, {
+      "display" : "$literal47$",
+      "value" : 46
+    }, {
+      "display" : "$literal48$",
+      "value" : 47
+    }, {
+      "display" : "$literal49$",
+      "value" : 48
+    }, {
+      "display" : "$literal50$",
+      "value" : 49
+    }, {
+      "display" : "$literal51$",
+      "value" : 50
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "SizeField",
+    "valueType" : "number",
+    "defaultValue" : 8,
+    "configTitle" : "$literal52$",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "$literal3$",
+      "value" : 2
+    }, {
+      "display" : "$literal4$",
+      "value" : 3
+    }, {
+      "display" : "$literal5$",
+      "value" : 4
+    }, {
+      "display" : "$literal6$",
+      "value" : 5
+    }, {
+      "display" : "$literal7$",
+      "value" : 6
+    }, {
+      "display" : "$literal8$",
+      "value" : 7
+    }, {
+      "display" : "$literal9$",
+      "value" : 8
+    }, {
+      "display" : "$literal10$",
+      "value" : 9
+    }, {
+      "display" : "$literal11$",
+      "value" : 10
+    }, {
+      "display" : "$literal12$",
+      "value" : 11
+    }, {
+      "display" : "$literal13$",
+      "value" : 12
+    }, {
+      "display" : "$literal14$",
+      "value" : 13
+    }, {
+      "display" : "$literal15$",
+      "value" : 14
+    }, {
+      "display" : "$literal16$",
+      "value" : 15
+    }, {
+      "display" : "$literal17$",
+      "value" : 16
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "ShowTimer",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "$literal53$",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "ShowSettingsButton",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "$literal54$",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "UseTouchTap",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "$literal55$",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "UseTouchHold",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "$literal56$",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "$literal48$" : "47",
+      "$literal0$" : "Number of Mines",
+      "$literal16$" : "15",
+      "$literal24$" : "23",
+      "$literal36$" : "35",
+      "$literal4$" : "3",
+      "$literal28$" : "27",
+      "$literal40$" : "39",
+      "$literal8$" : "7",
+      "$literal52$" : "Board Size",
+      "$literal44$" : "43",
+      "$literal12$" : "11",
+      "$literal56$" : "Long Press Flags",
+      "$literal20$" : "19",
+      "$literal32$" : "31",
+      "$literal15$" : "14",
+      "$literal27$" : "26",
+      "$literal3$" : "2",
+      "$literal35$" : "34",
+      "$literal47$" : "46",
+      "$literal19$" : "18",
+      "$literal7$" : "6",
+      "$literal39$" : "38",
+      "$literal51$" : "50",
+      "$literal11$" : "10",
+      "$literal55$" : "Tap to Select",
+      "$literal23$" : "22",
+      "$literal31$" : "30",
+      "$literal43$" : "42",
+      "AppName" : "Mines",
+      "$literal26$" : "25",
+      "$literal38$" : "37",
+      "$literal46$" : "45",
+      "$literal2$" : "1",
+      "$literal14$" : "13",
+      "$literal6$" : "5",
+      "$literal18$" : "17",
+      "$literal30$" : "29",
+      "$literal50$" : "49",
+      "$literal22$" : "21",
+      "$literal34$" : "33",
+      "$literal42$" : "41",
+      "$literal10$" : "9",
+      "$literal54$" : "Display Settings Button",
+      "$literal1$" : "0",
+      "$literal37$" : "36",
+      "$literal49$" : "48",
+      "$literal13$" : "12",
+      "$literal25$" : "24",
+      "$literal5$" : "4",
+      "$literal17$" : "16",
+      "$literal29$" : "28",
+      "$literal9$" : "8",
+      "$literal41$" : "40",
+      "$literal33$" : "32",
+      "$literal45$" : "44",
+      "$literal53$" : "Display Timer",
+      "$literal21$" : "20"
+    }
+  }
+}
